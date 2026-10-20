@@ -1,0 +1,1731 @@
+README.md
+  s_34886dd96a3cf1::t_9203ade3f5ad78 62,96-97
+THIRD_PARTY.md
+  s_34886dd96a3cf1::t_8f238e5f9b110b 16-17
+ext/3d/ABOUT
+  s_34886dd96a3cf1::t_764986b29eeb6c 1
+ext/3d/skills/3dviz-pro-max/LICENSE
+  s_34886dd96a3cf1::t_ddd3e296549cb0 1-21
+ext/3d/skills/3dviz-pro-max/SKILL.md
+  s_34886dd96a3cf1::t_c6130079f12f5f 1-136
+ext/3d/skills/3dviz-pro-max/UPSTREAM.json
+  s_34886dd96a3cf1::t_07666d5b42aa50 1-9
+ext/3d/skills/3dviz-pro-max/agents/openai.yaml
+  s_34886dd96a3cf1::t_18d3d9a80a83fe 1-4
+ext/3d/skills/3dviz-pro-max/data/catalog-summary.json
+  s_34886dd96a3cf1::t_37c5d6da543e14 1-62
+ext/3d/skills/3dviz-pro-max/data/directions.json
+  s_34886dd96a3cf1::t_8cc0a73a1839e4 1-98
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-barrel.json
+  s_34886dd96a3cf1::t_ba6adb931ddb64 1-304
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-biped-walker.json
+  s_34886dd96a3cf1::t_374e199970f32e 1-335
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-cart.json
+  s_34886dd96a3cf1::t_80a7d6e7acbe19 1-321
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-clothesline.json
+  s_34886dd96a3cf1::t_f778352ceef1a8 1-293
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-crate.json
+  s_34886dd96a3cf1::t_08041d00a9bcc8 1-277
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-fence-run.json
+  s_34886dd96a3cf1::t_2dcf53098b2574 1-292
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-iron-lantern.json
+  s_34886dd96a3cf1::t_12f5abb1d0842e 1-265
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-lantern-post.json
+  s_34886dd96a3cf1::t_ee676fd01e4ae1 1-287
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-long-hall.json
+  s_34886dd96a3cf1::t_9b5972b3a98bee 1-377
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-market-stall.json
+  s_34886dd96a3cf1::t_022df85cb4f6a0 1-361
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-quadruped-walker.json
+  s_34886dd96a3cf1::t_8595a361067fb3 1-332
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-reeds.json
+  s_34886dd96a3cf1::t_19d7106ac734e0 1-294
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-rock-cluster.json
+  s_34886dd96a3cf1::t_ca9bfd3edcdbb7 1-275
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-round-tower.json
+  s_34886dd96a3cf1::t_e11d5253a40587 1-364
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-signboard.json
+  s_34886dd96a3cf1::t_cfcf3ea0d374b1 1-323
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-stone-bridge.json
+  s_34886dd96a3cf1::t_714ea00e0da112 1-365
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-stone-guildhall.json
+  s_34886dd96a3cf1::t_2cd6f4c1df842d 1-281
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-timber-cottage.json
+  s_34886dd96a3cf1::t_9a82278e268efc 1-336
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-tree-conifer.json
+  s_34886dd96a3cf1::t_05106bd900d42a 1-289
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-tree-round.json
+  s_34886dd96a3cf1::t_d2b3ee4b0f549e 1-301
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-watermill.json
+  s_34886dd96a3cf1::t_8246b809c2f28a 1-388
+ext/3d/skills/3dviz-pro-max/data/knowledge/blueprint/blueprint-well.json
+  s_34886dd96a3cf1::t_cdf32f3715adaf 1-332
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/camera-orbit-follow-rig.json
+  s_34886dd96a3cf1::t_c7db2ab8603be4 1-156
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/comparison-stage.json
+  s_34886dd96a3cf1::t_ad1f354b53a62a 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/hero-and-context.json
+  s_34886dd96a3cf1::t_7921547885a1b9 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/linked-spatial-small-multiples.json
+  s_34886dd96a3cf1::t_1d7930423cc47e 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/macro-to-micro-scale-transition.json
+  s_34886dd96a3cf1::t_f018e11a920c52 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/navigable-density-rest-areas.json
+  s_34886dd96a3cf1::t_7147f9c067e0a1 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/sectional-depth-composition.json
+  s_34886dd96a3cf1::t_1fc793acd2de1c 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/composition-profile/terrain-landmark-rhythm.json
+  s_34886dd96a3cf1::t_3cbd538990c3cf 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/cf-packed-field-decoding-validation.json
+  s_34886dd96a3cf1::t_aebf80e709523b 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/periodic-molecule-image-validation.json
+  s_34886dd96a3cf1::t_e69802f419ef13 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/segmentation-label-reference-grid-validation.json
+  s_34886dd96a3cf1::t_e6c431eecd50b0 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-analytic-decay-rate.json
+  s_34886dd96a3cf1::t_9589ccbe426fa1 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-anatomical-orientation-frame.json
+  s_34886dd96a3cf1::t_55fed4e56f5e25 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-basis-column-correspondence.json
+  s_34886dd96a3cf1::t_d023e4fa5ca117 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-bfs-layer-invariant.json
+  s_34886dd96a3cf1::t_7b32cbc05dd498 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-bond-angle-measurement.json
+  s_34886dd96a3cf1::t_2007c65c759e9c 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-bond-provenance-not-distance.json
+  s_34886dd96a3cf1::t_a08f1e689f4838 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-clash-query-scope.json
+  s_34886dd96a3cf1::t_815cb0680b723c 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-clock-commit-boundary.json
+  s_34886dd96a3cf1::t_947307cb22a919 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-command-feedback-odometry.json
+  s_34886dd96a3cf1::t_1d044833bbd3f6 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-constraint-ratio-kinematics.json
+  s_34886dd96a3cf1::t_004145d51db182 1-97
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-contact-root-selection.json
+  s_34886dd96a3cf1::t_9ecfd079eb59cc 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-contour-extraction-residual.json
+  s_34886dd96a3cf1::t_0ec8019c3b48da 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-density-versus-area.json
+  s_34886dd96a3cf1::t_a53a9b1bc40215 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-depth-pressure-shape-independence.json
+  s_34886dd96a3cf1::t_84ac4c768ffd22 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-determinant-conditioning.json
+  s_34886dd96a3cf1::t_2ec42cfd13c868 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-discrete-event-ordering.json
+  s_34886dd96a3cf1::t_3050a807836364 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-discrete-occupancy-exactness.json
+  s_34886dd96a3cf1::t_a0030295ec2837 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-documented-versus-interpretive-layer.json
+  s_34886dd96a3cf1::t_08a0c7bff4696c 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-drag-to-cell-commit.json
+  s_34886dd96a3cf1::t_82580fcf22a1d9 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-estimator-scaling-and-seed.json
+  s_34886dd96a3cf1::t_3aaf50fc44ea81 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-euler-characteristic-count.json
+  s_34886dd96a3cf1::t_2b1f51fcb4846a 1-97
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-evaluation-order-independence.json
+  s_34886dd96a3cf1::t_e044eefdca54f9 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-exhaustive-truth-table.json
+  s_34886dd96a3cf1::t_7e723b1d53ad69 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-explode-rest-restoration.json
+  s_34886dd96a3cf1::t_0c8188bec4fb89 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-filament-band-conservation.json
+  s_34886dd96a3cf1::t_711c87156b9826 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-flux-divergence-balance.json
+  s_34886dd96a3cf1::t_47814c65afe908 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-footprint-sweep-clearance.json
+  s_34886dd96a3cf1::t_5797ed4c9b6136 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-forward-kinematics-home-and-links.json
+  s_34886dd96a3cf1::t_13236c07b55598 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-frame-handedness-orientation.json
+  s_34886dd96a3cf1::t_45eef14a61ac4c 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-frame-transport-nonorientable.json
+  s_34886dd96a3cf1::t_c77d07826229c7 1-97
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-gesture-move-arbitration.json
+  s_34886dd96a3cf1::t_e0e0f00716c236 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-gradient-finite-difference.json
+  s_34886dd96a3cf1::t_05fb1e0172c0fb 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-graph-evidence-coverage.json
+  s_34886dd96a3cf1::t_7d392e6fcc3989 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-graph-move-and-hint.json
+  s_34886dd96a3cf1::t_08093a8950f03c 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-group-closure-table.json
+  s_34886dd96a3cf1::t_a56515e49cc4fb 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-ik-convergence-reporting.json
+  s_34886dd96a3cf1::t_c2017f4a3ed21c 1-97
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-illuminated-fraction-phase.json
+  s_34886dd96a3cf1::t_ec99264feeb29a 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-illumination-geometry-tilt.json
+  s_34886dd96a3cf1::t_06c17036a2d261 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-implicit-surface-residual.json
+  s_34886dd96a3cf1::t_945d26b10018a7 1-97
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-integrator-energy-drift.json
+  s_34886dd96a3cf1::t_93227f45308dda 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-item-conservation-ledger.json
+  s_34886dd96a3cf1::t_7e4e38f58f9256 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-joint-limit-rejection.json
+  s_34886dd96a3cf1::t_b3bc406b7796e2 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-kepler-solver-residual.json
+  s_34886dd96a3cf1::t_c8de20bfc2b590 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-lattice-site-accounting.json
+  s_34886dd96a3cf1::t_2ba8f9764da4de 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-mode-sampling-and-nodes.json
+  s_34886dd96a3cf1::t_853bdbcbb7aa7f 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-move-inverse-closure.json
+  s_34886dd96a3cf1::t_2db9193f137e96 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-partition-tiling-signed-sum.json
+  s_34886dd96a3cf1::t_f23d69d2420284 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-permutation-bijection-cycles.json
+  s_34886dd96a3cf1::t_2b48fd5c2dd575 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-pose-silhouette-legibility.json
+  s_34886dd96a3cf1::t_3f51aaaef662cc 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-prescribed-rate-age-distance.json
+  s_34886dd96a3cf1::t_b7dd76378a4d54 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-pressure-flow-sign-consistency.json
+  s_34886dd96a3cf1::t_939ea5781693d2 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-probability-mass-normalization.json
+  s_34886dd96a3cf1::t_931e81a08b5440 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-projection-overreading-guard.json
+  s_34886dd96a3cf1::t_ce301e83ef0b02 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-radius-power-law-scaling.json
+  s_34886dd96a3cf1::t_f366cf33b97864 1-99
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-refraction-branch-handling.json
+  s_34886dd96a3cf1::t_f8969f6db778b7 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-relaxation-monotonicity.json
+  s_34886dd96a3cf1::t_323c8679baddb6 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-resource-exclusivity-blocking.json
+  s_34886dd96a3cf1::t_e3ea7586175e28 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-scene-scale-depth-budget.json
+  s_34886dd96a3cf1::t_5abd61e9d3c84e 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-scrub-pose-determinism.json
+  s_34886dd96a3cf1::t_bdb62384288b79 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-section-flux-conservation.json
+  s_34886dd96a3cf1::t_97d4879b2e37c6 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-section-plane-dimension-invariance.json
+  s_34886dd96a3cf1::t_bc2fa745bf35d2 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-singularity-exclusion-superposition.json
+  s_34886dd96a3cf1::t_af6fe7c42838ec 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-slot-occupancy-integrity.json
+  s_34886dd96a3cf1::t_6b3080f081bf19 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-small-angle-approximation-bound.json
+  s_34886dd96a3cf1::t_f94023907ee96d 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-sort-multiset-and-stability.json
+  s_34886dd96a3cf1::t_c1e5c74148d777 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-stance-foot-slip.json
+  s_34886dd96a3cf1::t_23bd154dfa56f0 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-structure-identity-persistence.json
+  s_34886dd96a3cf1::t_f235f6e9852cc6 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-structure-naming-attribution.json
+  s_34886dd96a3cf1::t_feb745ea9a7ab9 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-trace-causal-ordering.json
+  s_34886dd96a3cf1::t_cd7f007e7bcdbf 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-traversable-support-clearance.json
+  s_34886dd96a3cf1::t_5579e15b486e9b 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-unfolding-hinge-isometry.json
+  s_34886dd96a3cf1::t_e66e30d3ab0380 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/domain-validation/validation-volume-quadrature-versus-mesh.json
+  s_34886dd96a3cf1::t_2889feb1ac616a 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/hard-surface-bevel-normal-contract.json
+  s_34886dd96a3cf1::t_c0eebf405d0a1f 1-110
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/lod-screen-error-continuity.json
+  s_34886dd96a3cf1::t_475bd6657b23f1 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/morph-target-topology-compatibility.json
+  s_34886dd96a3cf1::t_4c56513755fe88 1-125
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-cad-tessellation-identity.json
+  s_34886dd96a3cf1::t_75734d8a2769ab 1-131
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-curve-tube-frames.json
+  s_34886dd96a3cf1::t_d961d31980fb43 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-indexed-manifold-mesh.json
+  s_34886dd96a3cf1::t_17de4067508d1c 1-130
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-isosurface-threshold.json
+  s_34886dd96a3cf1::t_6b2760f8e75538 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-parametric-surface-domain.json
+  s_34886dd96a3cf1::t_7fd7fa2de4cbed 1-114
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-point-cloud-sampling.json
+  s_34886dd96a3cf1::t_2c178ede8d7b3a 1-128
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-skinned-articulated-rig.json
+  s_34886dd96a3cf1::t_cf3cad70273425 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/shared-voxel-field-grid.json
+  s_34886dd96a3cf1::t_c9fcec31da3c0d 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/geometry-profile/uv-atlas-bake-correspondence.json
+  s_34886dd96a3cf1::t_ad4a001654c4d5 1-132
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/controlled-experiment.json
+  s_34886dd96a3cf1::t_50e95e8410fee1 1-59
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/cutaway-explode.json
+  s_34886dd96a3cf1::t_ec75e9ec4b4974 1-71
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/detail-inset-context-anchor.json
+  s_34886dd96a3cf1::t_1394597532c5ba 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/geometric-measurement-model-units.json
+  s_34886dd96a3cf1::t_6c5da8e8238fa9 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/object-isolation.json
+  s_34886dd96a3cf1::t_cf969475c2386f 1-71
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/pbr-channel-isolation-inspection.json
+  s_34886dd96a3cf1::t_d2f87d0b8de595 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/runtime-cost-and-source-node-inspection.json
+  s_34886dd96a3cf1::t_5866c180b10957 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/skin-weight-and-deformation-inspection.json
+  s_34886dd96a3cf1::t_4c8009604f77d1 1-141
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/synchronized-orthogonal-slices.json
+  s_34886dd96a3cf1::t_4245b2fea70aef 1-81
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/topology-and-normal-diagnostic-view.json
+  s_34886dd96a3cf1::t_401dc945cd33cb 1-128
+ext/3d/skills/3dviz-pro-max/data/knowledge/inspection-pattern/uv-seam-and-density-inspection.json
+  s_34886dd96a3cf1::t_beee64ec5a2a67 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/accessible-spatial-controls.json
+  s_34886dd96a3cf1::t_7a2885a444f351 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/constraint-aware-object-manipulation.json
+  s_34886dd96a3cf1::t_f747953a5652a5 1-126
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/guided-exploration-reversible-steps.json
+  s_34886dd96a3cf1::t_7fd44fd464f4f4 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/inspectable-selection.json
+  s_34886dd96a3cf1::t_d110caadfbced0 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/linked-plot-spatial-selection.json
+  s_34886dd96a3cf1::t_1752f3e9efbf48 1-81
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/modality-independent-action-map.json
+  s_34886dd96a3cf1::t_37b0af74aa49a3 1-125
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/multi-selection-hierarchy.json
+  s_34886dd96a3cf1::t_504f616c79154c 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/parameter-experiment.json
+  s_34886dd96a3cf1::t_0a433926026f8c 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/snap-preview-and-commit.json
+  s_34886dd96a3cf1::t_ce8c37ff515074 1-125
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/spatial-annotation-authoring.json
+  s_34886dd96a3cf1::t_ad73037e612422 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/interaction-profile/transactional-undo-redo.json
+  s_34886dd96a3cf1::t_2d731a869ffffa 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/baked-runtime-lightmap-ownership.json
+  s_34886dd96a3cf1::t_dca299489a30ed 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/blender-three-ibl-shadow-ownership.json
+  s_34886dd96a3cf1::t_2616a1fd07f3c8 1-130
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/emissive-practical-light-balance.json
+  s_34886dd96a3cf1::t_8043fc5e9a83ea 1-130
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-dark-studio-product.json
+  s_34886dd96a3cf1::t_f789d377af9790 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-dawn-cool.json
+  s_34886dd96a3cf1::t_f627944c7ce525 1-183
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-dusk-golden-hour.json
+  s_34886dd96a3cf1::t_11479d4aa37cdd 1-181
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-fog-shafts.json
+  s_34886dd96a3cf1::t_7040d6ad9c378c 1-190
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-night-lantern.json
+  s_34886dd96a3cf1::t_acb558211e4d91 1-196
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-noir-hard-key.json
+  s_34886dd96a3cf1::t_13ae06827c4eb3 1-184
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-overcast-soft.json
+  s_34886dd96a3cf1::t_2bfac70644faba 1-177
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-mood-underwater.json
+  s_34886dd96a3cf1::t_6d323335e6f96f 1-189
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/lighting-time-of-day-sun-arc.json
+  s_34886dd96a3cf1::t_d6be49c2abe429 1-214
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/local-reflection-probe-scope.json
+  s_34886dd96a3cf1::t_9e3fe7673452c9 1-131
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-display-color-management.json
+  s_34886dd96a3cf1::t_23d0869e55f8fa 1-140
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-light-comparison-rig.json
+  s_34886dd96a3cf1::t_7f675f98a38dec 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-pbr-studio-environment.json
+  s_34886dd96a3cf1::t_c887a2e154921d 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-shadow-volume-fit.json
+  s_34886dd96a3cf1::t_d6a82c0673e7f1 1-121
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-stylized-outdoor-daylight.json
+  s_34886dd96a3cf1::t_550455d429ecf0 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-surface-feature-inspection-light.json
+  s_34886dd96a3cf1::t_677d71dd803016 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-transmissive-enclosure-light.json
+  s_34886dd96a3cf1::t_b4f27e73dd26ae 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/shared-unlit-quantitative-encoding.json
+  s_34886dd96a3cf1::t_d490c05ada57c7 1-135
+ext/3d/skills/3dviz-pro-max/data/knowledge/lighting-profile/temporal-shadow-exposure-stability.json
+  s_34886dd96a3cf1::t_d60dc5045f85ac 1-120
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/blender-three-metalrough-orm-translation.json
+  s_34886dd96a3cf1::t_c15f2b26f71ef0 1-133
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/blender-three-thick-volume-handoff.json
+  s_34886dd96a3cf1::t_2b7e877a0ddfbd 1-136
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/blender-three-transparency-boundaries.json
+  s_34886dd96a3cf1::t_9968f1204ab8e2 1-144
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/conductor-surface.json
+  s_34886dd96a3cf1::t_940bcff254b095 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/dielectric-surface.json
+  s_34886dd96a3cf1::t_4fd4d7703101ab 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/height-detail-representation-boundary.json
+  s_34886dd96a3cf1::t_63abfd856dedf3 1-118
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/layered-decal-surface-handoff.json
+  s_34886dd96a3cf1::t_927333c25ecf0f 1-120
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-ceramic-body-glaze.json
+  s_34886dd96a3cf1::t_9b2957274ea448 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-composite-reinforcement-surface.json
+  s_34886dd96a3cf1::t_7097dc74e24e41 1-81
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-corrugated-board-edge.json
+  s_34886dd96a3cf1::t_803f38eb67a502 1-80
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-fdm-layer-seam.json
+  s_34886dd96a3cf1::t_b6993c0b39f1cf 1-81
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-ice-snow-structure.json
+  s_34886dd96a3cf1::t_fe7b635d9e9341 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-oxidized-metal-layers.json
+  s_34886dd96a3cf1::t_6810c2ff272179 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-porous-weathered-stone.json
+  s_34886dd96a3cf1::t_4d1c26a60343df 1-84
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-skin-scattering-approximation.json
+  s_34886dd96a3cf1::t_752542c577334c 1-82
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-water-surface-cues.json
+  s_34886dd96a3cf1::t_c1187f84fc4c5c 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-wood-cut-grain.json
+  s_34886dd96a3cf1::t_00e9d6483ec503 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/material-woven-cloth-direction.json
+  s_34886dd96a3cf1::t_9df2bb681f3fcf 1-85
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/surface-tier-defaults.json
+  s_34886dd96a3cf1::t_16c174b51e4d05 1-174
+ext/3d/skills/3dviz-pro-max/data/knowledge/material-profile/transmissive-medium.json
+  s_34886dd96a3cf1::t_d3d00d109eee95 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/animation-layer-track-mask.json
+  s_34886dd96a3cf1::t_af1079c60d240b 1-130
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/articulation-from-motion.json
+  s_34886dd96a3cf1::t_63c1da69701222 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/blender-deformation-animation-handoff.json
+  s_34886dd96a3cf1::t_8f96319f8b5a5d 1-138
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/clip-event-marker-contract.json
+  s_34886dd96a3cf1::t_a3d95531df0e83 1-126
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/interruptible-animation-transition.json
+  s_34886dd96a3cf1::t_7a36a047364ba5 1-116
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/interruptible-focus.json
+  s_34886dd96a3cf1::t_993e59e5213db6 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/loop-seam-continuity.json
+  s_34886dd96a3cf1::t_3746d952441365 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/morph-expression-channel-ownership.json
+  s_34886dd96a3cf1::t_c4e46d800d2b69 1-126
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/physics-timeline-lifecycle.json
+  s_34886dd96a3cf1::t_9eb7d7a678851a 1-122
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/root-motion-runtime-ownership.json
+  s_34886dd96a3cf1::t_d127a9c8aa3357 1-114
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/slider-crank-closure.json
+  s_34886dd96a3cf1::t_a25e253554adee 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/motion-profile/state-playback.json
+  s_34886dd96a3cf1::t_235b5e67a84be0 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/articulated-limb.json
+  s_34886dd96a3cf1::t_75198b79b189b4 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/ball-bearing-race-cage-assembly.json
+  s_34886dd96a3cf1::t_ce70a7104db8fe 1-80
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/bridge-bearing-support-system.json
+  s_34886dd96a3cf1::t_e62aebbec3fc15 1-92
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/deformable-prop-support-cage.json
+  s_34886dd96a3cf1::t_f870ff68416318 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/feathered-wing-assembly.json
+  s_34886dd96a3cf1::t_37e2713cebbde9 1-92
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/framed-shelter.json
+  s_34886dd96a3cf1::t_d5dac9ada9fb6b 1-71
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/gear-mechanism.json
+  s_34886dd96a3cf1::t_513010ed717a66 1-56
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/hard-surface-functional-assembly.json
+  s_34886dd96a3cf1::t_0785f165b64b61 1-117
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/hero-detail-ladder-defaults.json
+  s_34886dd96a3cf1::t_60b12fff22edaf 1-136
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/hero-prop-detail-hierarchy.json
+  s_34886dd96a3cf1::t_ed9cc1d4959987 1-122
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/hollow-vessel-liquid-cavity.json
+  s_34886dd96a3cf1::t_396f0e1dc9ca92 1-90
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/layered-garment-support.json
+  s_34886dd96a3cf1::t_8267f308e39a51 1-91
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/masonry-arch-centering.json
+  s_34886dd96a3cf1::t_def77520f699ce 1-93
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/modular-environment-kit-sockets.json
+  s_34886dd96a3cf1::t_38e894d78f48d0 1-125
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/quadruped-body-support.json
+  s_34886dd96a3cf1::t_aa8f5fbe1f0087 1-93
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/quarter-turn-ball-valve-cutaway.json
+  s_34886dd96a3cf1::t_eae607910582f3 1-81
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/tree-crown-root-architecture.json
+  s_34886dd96a3cf1::t_9589c92228749e 1-91
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/watermill-drive-train.json
+  s_34886dd96a3cf1::t_ee015583a30bbb 1-93
+ext/3d/skills/3dviz-pro-max/data/knowledge/object-archetype/zipper-tape-slider-closure.json
+  s_34886dd96a3cf1::t_833b2fe16444ad 1-80
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/deterministic-review-capture-package.json
+  s_34886dd96a3cf1::t_189a93a368e5b0 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/embeddable-scene-contract.json
+  s_34886dd96a3cf1::t_5f937afd06bfe5 1-117
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/progressive-asset-streaming-output.json
+  s_34886dd96a3cf1::t_f4fc2b3a265657 1-118
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-cad-exchange-boundary.json
+  s_34886dd96a3cf1::t_1c781e363e5b6a 1-132
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-field-data-playback-bridge.json
+  s_34886dd96a3cf1::t_4b3da72b9584b4 1-137
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-gltf-asset-bridge.json
+  s_34886dd96a3cf1::t_b315fb969cf95a 1-132
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-interactive-web-scene.json
+  s_34886dd96a3cf1::t_c95478de05405a 1-133
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-offline-frame-render.json
+  s_34886dd96a3cf1::t_c777623cb34bf1 1-131
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-reproducible-animation-export.json
+  s_34886dd96a3cf1::t_62a0a0fad18b1f 1-125
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-static-accessible-fallback.json
+  s_34886dd96a3cf1::t_9736aca498e90d 1-122
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/shared-volume-visualization-stack.json
+  s_34886dd96a3cf1::t_68526a87bed7dc 1-147
+ext/3d/skills/3dviz-pro-max/data/knowledge/output-profile/webxr-delivery-boundary.json
+  s_34886dd96a3cf1::t_df695daf8200f6 1-120
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/authored-locomotion.json
+  s_34886dd96a3cf1::t_b2a25d6b0ee0fa 1-58
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/breakable-joint-threshold-contract.json
+  s_34886dd96a3cf1::t_d40ada7bae87c3 1-134
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/buoyancy-displacement.json
+  s_34886dd96a3cf1::t_deeeb50c2d4c1a 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/cantilever-tip-bending.json
+  s_34886dd96a3cf1::t_d149769cfaff00 1-87
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/circular-shaft-torsion.json
+  s_34886dd96a3cf1::t_0a6729d5e7a395 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/cloth-display-versus-simulation.json
+  s_34886dd96a3cf1::t_15db4662be264b 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/compliant-spring-motion.json
+  s_34886dd96a3cf1::t_82ae1873ca1368 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/compound-collider-mass-properties.json
+  s_34886dd96a3cf1::t_9eccab007146bd 1-127
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/constrained-gear-motion.json
+  s_34886dd96a3cf1::t_e497572d25abb4 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/damped-settling.json
+  s_34886dd96a3cf1::t_0901f54e6438a4 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/flat-belt-traction-bound.json
+  s_34886dd96a3cf1::t_9842f9e288f85b 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/granular-aggregate-approximation.json
+  s_34886dd96a3cf1::t_5f433019edcec6 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/gravity-contact.json
+  s_34886dd96a3cf1::t_ccfbc7076cb86d 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/hertz-sphere-contact.json
+  s_34886dd96a3cf1::t_2584155d2ace64 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/kinematic-dynamic-velocity-handoff.json
+  s_34886dd96a3cf1::t_b1b9cec420b263 1-123
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/liquid-coverage-versus-flow.json
+  s_34886dd96a3cf1::t_88a871951669c2 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/pendulum-hinge-constraint.json
+  s_34886dd96a3cf1::t_f31fc3dc113934 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/rolling-versus-sliding.json
+  s_34886dd96a3cf1::t_24ff8b6a6ed6e2 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/physical-behavior/slack-cable-tension.json
+  s_34886dd96a3cf1::t_82eb4e9367d0cb 1-86
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/assembly-layer-reveal.json
+  s_34886dd96a3cf1::t_a95b0656b76586 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/camera-authored-viewpoints-and-reset.json
+  s_34886dd96a3cf1::t_34cfea9f1c60f0 1-162
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/graph-in-space.json
+  s_34886dd96a3cf1::t_8bc16a2fff01b5 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/progressive-control-disclosure.json
+  s_34886dd96a3cf1::t_0cf4bcc725e15a 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/responsive-spatial-label-hierarchy.json
+  s_34886dd96a3cf1::t_a167ff0c92690b 1-120
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/signed-field-section.json
+  s_34886dd96a3cf1::t_23bc69313b4fd6 1-64
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/source-model-runtime-provenance-panel.json
+  s_34886dd96a3cf1::t_bd618247de790f 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/presentation-profile/uncertainty-interval-encoding.json
+  s_34886dd96a3cf1::t_6af340aee17ed2 1-93
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/blender-three-procedural-shader-portability.json
+  s_34886dd96a3cf1::t_53a88a83fbeed0 1-135
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-algorithm-trace-as-data.json
+  s_34886dd96a3cf1::t_e3dc8a3463dbc9 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-anatomical-frame-and-planes.json
+  s_34886dd96a3cf1::t_55954aa88edd02 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-assembly-precedence-order.json
+  s_34886dd96a3cf1::t_100ddd98d2bbfd 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-basis-versus-coordinates.json
+  s_34886dd96a3cf1::t_aad39b285464c5 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-bond-graph-authority.json
+  s_34886dd96a3cf1::t_6d02f08f1ba52b 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-bottleneck-legibility.json
+  s_34886dd96a3cf1::t_4acc17f8e468ee 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-boundary-conditions-are-the-model.json
+  s_34886dd96a3cf1::t_7217ce995c6765 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-clearance-envelopes.json
+  s_34886dd96a3cf1::t_3c9e6ed2dca699 1-112
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-clocked-commit-separation.json
+  s_34886dd96a3cf1::t_5ee98caefc614d 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-commanded-versus-estimated-pose.json
+  s_34886dd96a3cf1::t_56f15f30398803 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-conservation-check-for-flow.json
+  s_34886dd96a3cf1::t_00777bcdf634db 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-creature-body-plan-coherence.json
+  s_34886dd96a3cf1::t_6097a2244aa6b2 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-crs-before-measurement.json
+  s_34886dd96a3cf1::t_f69d171dd66642 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-cycle-phase-state-machine.json
+  s_34886dd96a3cf1::t_fd121842627621 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-deformation-claim-limits.json
+  s_34886dd96a3cf1::t_067241751cee01 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-degenerate-section-cases.json
+  s_34886dd96a3cf1::t_3f82fcecb7f6a0 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-dem-resolution-limits.json
+  s_34886dd96a3cf1::t_8336b165de4f82 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-density-is-not-probability.json
+  s_34886dd96a3cf1::t_ba4e80a9ab7149 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-determinant-sign-and-collapse.json
+  s_34886dd96a3cf1::t_0c6f32218aff16 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-discrete-event-timeline.json
+  s_34886dd96a3cf1::t_fd0b07a27e5952 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-dissection-layer-order.json
+  s_34886dd96a3cf1::t_64d405dbd44dad 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-distribution-encoding-choice.json
+  s_34886dd96a3cf1::t_30da71d0e22296 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-domain-and-singularity-window.json
+  s_34886dd96a3cf1::t_f7012d245b580e 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-dual-scale-disclosure.json
+  s_34886dd96a3cf1::t_0bcd4f3b577c8f 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-eclipse-geometry-conditions.json
+  s_34886dd96a3cf1::t_464d0de60155b3 1-110
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-electron-geometry-versus-shape.json
+  s_34886dd96a3cf1::t_0de8c416f2896b 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-elevation-reference-and-units.json
+  s_34886dd96a3cf1::t_d2954d6bcd28b5 1-94
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-embedding-distance-caveats.json
+  s_34886dd96a3cf1::t_39d8f10979a40b 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-energy-budget-check.json
+  s_34886dd96a3cf1::t_d460f746759d6b 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-evaluator-owns-logic-values.json
+  s_34886dd96a3cf1::t_76e65863feb622 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-exhaustive-search-for-solvability.json
+  s_34886dd96a3cf1::t_789e9b7605652d 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-explicit-scheme-stability.json
+  s_34886dd96a3cf1::t_4395667744e491 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-exploded-offset-is-display.json
+  s_34886dd96a3cf1::t_175e6eebab0ac2 1-98
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-field-line-conventions.json
+  s_34886dd96a3cf1::t_e810ae8f0b8bb9 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-fixed-timestep-determinism.json
+  s_34886dd96a3cf1::t_2d9d9027c513a3 1-110
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-frame-composition-order.json
+  s_34886dd96a3cf1::t_7da135c765886a 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-gait-contact-consistency.json
+  s_34886dd96a3cf1::t_f1e29a1e4efc8c 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-gradient-geometry-invariant.json
+  s_34886dd96a3cf1::t_3b0bce3343d39a 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-heritage-evidence-separation.json
+  s_34886dd96a3cf1::t_394c5f8f7461f5 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-ideal-flow-regime-limits.json
+  s_34886dd96a3cf1::t_41332a42c21491 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-ik-solution-multiplicity.json
+  s_34886dd96a3cf1::t_cff9b769f0caa1 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-interior-visibility.json
+  s_34886dd96a3cf1::t_22d63ccedd5cf8 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-joint-limit-in-model.json
+  s_34886dd96a3cf1::t_95138a2b0babc1 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-joint-space-versus-task-space.json
+  s_34886dd96a3cf1::t_6b3fc6b49d77b5 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-kinematics-versus-dynamics.json
+  s_34886dd96a3cf1::t_1a00ed92271119 1-110
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-label-implies-relation.json
+  s_34886dd96a3cf1::t_a4755155d4b8fb 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-lattice-state-not-floats.json
+  s_34886dd96a3cf1::t_9472aa8e0e3534 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-legal-move-before-animation.json
+  s_34886dd96a3cf1::t_706f1a06faba3e 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-mating-feature-detail.json
+  s_34886dd96a3cf1::t_38a4be6c07e0f0 1-98
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-mesh-collider-functional-fidelity.json
+  s_34886dd96a3cf1::t_732e739fde9bd6 1-124
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-mesh-versus-combinatorial-model.json
+  s_34886dd96a3cf1::t_a2925b39686761 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-mode-boundary-conditions.json
+  s_34886dd96a3cf1::t_cb2efa153487c3 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-model-provenance-not-clinical.json
+  s_34886dd96a3cf1::t_564f9a1959c736 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-molecular-representation-choice.json
+  s_34886dd96a3cf1::t_e4e905d680f925 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-motion-source-selection.json
+  s_34886dd96a3cf1::t_80689f16adf689 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-notation-conventions.json
+  s_34886dd96a3cf1::t_9d0f20f5188028 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-observer-frame-and-viewpoint.json
+  s_34886dd96a3cf1::t_b7633e3c0ddaa7 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-one-matrix-two-views.json
+  s_34886dd96a3cf1::t_03a71946d8027d 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-orbital-speed-varies.json
+  s_34886dd96a3cf1::t_57723b9493d5e1 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-overlap-drives-force.json
+  s_34886dd96a3cf1::t_e0e3725c812199 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-parametric-construction-authority.json
+  s_34886dd96a3cf1::t_a72d1c52893011 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-part-identity-and-variants.json
+  s_34886dd96a3cf1::t_240d80d7ab319f 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-permutation-state-authority.json
+  s_34886dd96a3cf1::t_17df41dee58b6b 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-propagation-timing-claim.json
+  s_34886dd96a3cf1::t_df09a63da50c5f 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-queue-capacity-and-flow-law.json
+  s_34886dd96a3cf1::t_2f9684dac8cd4c 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-ray-versus-wave-model.json
+  s_34886dd96a3cf1::t_dbfcf0750530bf 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-real-unit-modelling.json
+  s_34886dd96a3cf1::t_1c340873df3621 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-relaxation-preconditions.json
+  s_34886dd96a3cf1::t_e31a86abab9a04 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-revolution-axis-and-profile.json
+  s_34886dd96a3cf1::t_d9bed35fed4283 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-riemann-approximation-visible.json
+  s_34886dd96a3cf1::t_629e972bf72678 1-107
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-rig-hierarchy-before-shape.json
+  s_34886dd96a3cf1::t_c2acaff55a44df 1-110
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-rotation-interpolation-path.json
+  s_34886dd96a3cf1::t_27d3f525b49fac 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-route-optimality-claims.json
+  s_34886dd96a3cf1::t_827a34131de844 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-sample-versus-population.json
+  s_34886dd96a3cf1::t_d17ab70631e0a9 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-sampling-resolution-and-features.json
+  s_34886dd96a3cf1::t_f10915dc2f54c7 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-scramble-reachability.json
+  s_34886dd96a3cf1::t_34b616ab4826f7 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-search-frontier-invariant.json
+  s_34886dd96a3cf1::t_4f329e3d827182 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-section-plane-versus-deletion.json
+  s_34886dd96a3cf1::t_5a3b5ae959aea7 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-service-layer-coordination.json
+  s_34886dd96a3cf1::t_f1f6add9c4ec47 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-settlement-function-variation.json
+  s_34886dd96a3cf1::t_599ac5000e0298 1-94
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-signal-flow-layout.json
+  s_34886dd96a3cf1::t_e97dd448664201 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-small-angle-validity.json
+  s_34886dd96a3cf1::t_a0722f2f85b713 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-solver-data-provenance.json
+  s_34886dd96a3cf1::t_550ca7c7336ba3 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-span-causality-and-time.json
+  s_34886dd96a3cf1::t_7823405b848617 1-114
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-stability-and-item-identity.json
+  s_34886dd96a3cf1::t_9a8fe2fd412176 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-standard-error-scaling.json
+  s_34886dd96a3cf1::t_a53ee72118d8b1 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-superposition-computed.json
+  s_34886dd96a3cf1::t_a9970a6c6a6473 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-symmetry-as-exact-permutation.json
+  s_34886dd96a3cf1::t_04ab9f055ff07e 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-terrain-height-authority.json
+  s_34886dd96a3cf1::t_bd7f5a96e7a185 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-texture-screen-footprint.json
+  s_34886dd96a3cf1::t_f1842eb8818e99 1-129
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-third-axis-must-carry-meaning.json
+  s_34886dd96a3cf1::t_d84eb62be9e6eb 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-topology-from-computation.json
+  s_34886dd96a3cf1::t_ddff4053962d38 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-undo-is-the-inverse-move.json
+  s_34886dd96a3cf1::t_4242a9346f0f60 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-unfolding-isometry.json
+  s_34886dd96a3cf1::t_46ee7be1db7acb 1-108
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-unit-cell-fractional-accounting.json
+  s_34886dd96a3cf1::t_03ad4c438533d0 1-106
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-vertical-exaggeration-disclosure.json
+  s_34886dd96a3cf1::t_e0e233aaec177e 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-visual-channel-legend.json
+  s_34886dd96a3cf1::t_468eab8355125f 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/reasoning-rule/reasoning-world-scale-and-traversal.json
+  s_34886dd96a3cf1::t_99c1b27b79bd2d 1-94
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/accessible-high-contrast-stylization.json
+  s_34886dd96a3cf1::t_8ab4064b0d5970 1-113
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/graphic-shape-language-across-asset-types.json
+  s_34886dd96a3cf1::t_db1e5b099a5cb1 1-90
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/motion-style-with-state-legibility.json
+  s_34886dd96a3cf1::t_5018d62173a60d 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-bioluminescent-deep-sea.json
+  s_34886dd96a3cf1::t_f9e5af2be43e82 1-216
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-cartoon.json
+  s_34886dd96a3cf1::t_a8bb9a1fd37875 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-cel-shaded.json
+  s_34886dd96a3cf1::t_651cd890e346ab 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-cinematic.json
+  s_34886dd96a3cf1::t_93e44cf0c165b2 1-199
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-clay.json
+  s_34886dd96a3cf1::t_a89a441714b883 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-faceted.json
+  s_34886dd96a3cf1::t_1f9fbc6f979b6f 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-felt-wool.json
+  s_34886dd96a3cf1::t_7b647b1c9e9f83 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-generative.json
+  s_34886dd96a3cf1::t_10bd201a24953d 1-190
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-geometric-abstract.json
+  s_34886dd96a3cf1::t_346f04d74d5a39 1-195
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-ghibli-painterly-pastoral.json
+  s_34886dd96a3cf1::t_b62bdb9a8bab5d 1-215
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-glass-translucent.json
+  s_34886dd96a3cf1::t_8d39a7a7a081ea 1-203
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-hand-painted.json
+  s_34886dd96a3cf1::t_4e8dea02f82248 1-189
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-holographic.json
+  s_34886dd96a3cf1::t_4309a34e2994eb 1-191
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-lantern-festival-riverside.json
+  s_34886dd96a3cf1::t_397819471b0be4 1-214
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-low-poly.json
+  s_34886dd96a3cf1::t_f818c172310cb0 1-189
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-minimalist.json
+  s_34886dd96a3cf1::t_4ed7a43061fd9c 1-190
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-monochrome-study.json
+  s_34886dd96a3cf1::t_3ea8d8b8dfabaa 1-195
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-neon-noir-rain.json
+  s_34886dd96a3cf1::t_e8605a371938ad 1-222
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-origami.json
+  s_34886dd96a3cf1::t_f4b49290050482 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-painterly.json
+  s_34886dd96a3cf1::t_61fbc7398cb305 1-189
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-papercraft.json
+  s_34886dd96a3cf1::t_590c41682dc682 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-photorealistic.json
+  s_34886dd96a3cf1::t_31fd4111d4dff5 1-201
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-retro-low-resolution.json
+  s_34886dd96a3cf1::t_9a98260c87a92f 1-190
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-scientific-encoding.json
+  s_34886dd96a3cf1::t_c7000c2623affa 1-185
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-stop-motion-inspired.json
+  s_34886dd96a3cf1::t_8fa4020cbe3381 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-stylized-realism.json
+  s_34886dd96a3cf1::t_5c16cb5ec58bdd 1-195
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-stylized.json
+  s_34886dd96a3cf1::t_abf089db2230f1 1-192
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-surreal.json
+  s_34886dd96a3cf1::t_9cfbbde0eab0d0 1-195
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-technical-illustration.json
+  s_34886dd96a3cf1::t_174eea59ec023a 1-184
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-tilt-shift-diorama.json
+  s_34886dd96a3cf1::t_eaaf0e9e9933db 1-208
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-toy-miniature.json
+  s_34886dd96a3cf1::t_499e45da6d3dbd 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-voxel.json
+  s_34886dd96a3cf1::t_68a2dca5bb1e6a 1-189
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/style-wireframe.json
+  s_34886dd96a3cf1::t_3edf8cf9ab5d66 1-187
+ext/3d/skills/3dviz-pro-max/data/knowledge/style-profile/stylized-pbr-material-response.json
+  s_34886dd96a3cf1::t_fe06032c7d5e09 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/environmental-story-clue-layers.json
+  s_34886dd96a3cf1::t_7c1c8258de6f42 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/historical-reference-versus-fiction-boundary.json
+  s_34886dd96a3cf1::t_e5b498387a859f 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/modular-theme-variation-without-cloning.json
+  s_34886dd96a3cf1::t_43da9cdf17589c 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-botanical-sanctuary.json
+  s_34886dd96a3cf1::t_712870888b7f5b 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-celestial-observatory.json
+  s_34886dd96a3cf1::t_33e97ebb98deff 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-ceremonial-stage.json
+  s_34886dd96a3cf1::t_d74deec5440df1 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-coastal-exploration.json
+  s_34886dd96a3cf1::t_c400a261b25ad8 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-cyberpunk-city.json
+  s_34886dd96a3cf1::t_4748d91fc299c4 1-96
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-dreamlike-library.json
+  s_34886dd96a3cf1::t_aad51b00a71555 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-fantasy-woodland.json
+  s_34886dd96a3cf1::t_5d267824528474 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-functional-prop-grammar.json
+  s_34886dd96a3cf1::t_0796083edbc996 1-102
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-heritage-fiction.json
+  s_34886dd96a3cf1::t_f7d805565a7e9d 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-industrial-workshop.json
+  s_34886dd96a3cf1::t_7b96b91749a005 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-playful-learning-lab.json
+  s_34886dd96a3cf1::t_1c98627212ca6d 1-70
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-science-fiction-outpost.json
+  s_34886dd96a3cf1::t_0ddb62e6d95296 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-solarpunk-community.json
+  s_34886dd96a3cf1::t_85b0ce8961f6a6 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-steampunk-workshop.json
+  s_34886dd96a3cf1::t_dd783d3b1743dc 1-98
+ext/3d/skills/3dviz-pro-max/data/knowledge/theme-profile/theme-underwater-discovery.json
+  s_34886dd96a3cf1::t_ec4e8870296768 1-69
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-baked-deformation-runtime-adapter.json
+  s_34886dd96a3cf1::t_c347e8bf763170 1-120
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-evaluated-mesh-handoff.json
+  s_34886dd96a3cf1::t_c4e011789ac243 1-112
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-headless-gltf-export-script.json
+  s_34886dd96a3cf1::t_1246433fc9846a 1-145
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-three-linear-color-handoff.json
+  s_34886dd96a3cf1::t_8a1075e73afcbc 1-154
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-three-tangent-normal-handoff.json
+  s_34886dd96a3cf1::t_4aaa9ac523d96d 1-128
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/blender-view-transform-tone-mapping-table.json
+  s_34886dd96a3cf1::t_80106c846f5380 1-144
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/bvh-spatial-query-adapter.json
+  s_34886dd96a3cf1::t_aeba9a1b540b8b 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/demand-driven-render-adapter.json
+  s_34886dd96a3cf1::t_cf32a3a16db426 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/dicom-image-frame-value-bridge.json
+  s_34886dd96a3cf1::t_0fbf91989abc39 1-95
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/fixed-step-interpolation-adapter.json
+  s_34886dd96a3cf1::t_a6ba1f9ff1d567 1-115
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/geometry-nodes-instance-handoff.json
+  s_34886dd96a3cf1::t_7865ba09f81778 1-132
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-animation-pointer-runtime-adapter.json
+  s_34886dd96a3cf1::t_50bd679e4eb30c 1-122
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-articulated-asset-adapter.json
+  s_34886dd96a3cf1::t_152280114a2ead 1-104
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-compression-decoder-lifecycle.json
+  s_34886dd96a3cf1::t_e226f24d285984 1-154
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-material-extension-matrix.json
+  s_34886dd96a3cf1::t_3547bfbac8f228 1-198
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-punctual-light-units-handoff.json
+  s_34886dd96a3cf1::t_f94b0289eea031 1-165
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-texture-transform-atlas-handoff.json
+  s_34886dd96a3cf1::t_fef8de00521c2c 1-123
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/gltf-transform-pivot-handoff.json
+  s_34886dd96a3cf1::t_778d3bbf812709 1-119
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/molecular-topology-trajectory-identity-bridge.json
+  s_34886dd96a3cf1::t_41e3d0c77cb67c 1-82
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/procedural-texture-colorspace-adapter.json
+  s_34886dd96a3cf1::t_c1f8fbe35a4b73 1-111
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/section-plane-clipping-adapter.json
+  s_34886dd96a3cf1::t_e26c962fd9f0b9 1-109
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-animation-mixer-adapter.json
+  s_34886dd96a3cf1::t_aa847b24273ac4 1-103
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-instanced-scenery-adapter.json
+  s_34886dd96a3cf1::t_387d5ae46bfbeb 1-105
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-light-units-and-exposure.json
+  s_34886dd96a3cf1::t_1e068e49d44582 1-194
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-pbr-adapter.json
+  s_34886dd96a3cf1::t_5cd61a80d940fb 1-75
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-rigid-body-adapter.json
+  s_34886dd96a3cf1::t_81f9a479735dde 1-76
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/three-scene-adapter.json
+  s_34886dd96a3cf1::t_1a0e029bf72ed6 1-72
+ext/3d/skills/3dviz-pro-max/data/knowledge/tool-adapter/vtk-field-association-bridge.json
+  s_34886dd96a3cf1::t_fa05fe46c48035 1-83
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/color-normal-material-parity.json
+  s_34886dd96a3cf1::t_e5d069ef45bf0d 1-123
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/gltf-roundtrip-asset-validation.json
+  s_34886dd96a3cf1::t_72839b5ccd84cf 1-145
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/interactive-scene-accessibility-validation.json
+  s_34886dd96a3cf1::t_a828beac7a92db 1-131
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/material-response-check.json
+  s_34886dd96a3cf1::t_34cc59d0ce7c6e 1-74
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/physical-action-reset.json
+  s_34886dd96a3cf1::t_514741db7172f1 1-72
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/structural-coherence.json
+  s_34886dd96a3cf1::t_536f704e8c730b 1-59
+ext/3d/skills/3dviz-pro-max/data/knowledge/validation-profile/validation-default-tolerance-rule.json
+  s_34886dd96a3cf1::t_ed255eccecf071 1-104
+ext/3d/skills/3dviz-pro-max/data/manifest.json
+  s_34886dd96a3cf1::t_7c512fb989ac1e 1-132
+ext/3d/skills/3dviz-pro-max/data/recipes/accessible-clearance-study.json
+  s_34886dd96a3cf1::t_e27ecd9a551679 1-138
+ext/3d/skills/3dviz-pro-max/data/recipes/agent-harness.json
+  s_34886dd96a3cf1::t_ad4ffb5c240a88 1-81
+ext/3d/skills/3dviz-pro-max/data/recipes/agv-zone-reservation.json
+  s_34886dd96a3cf1::t_c9b43dd7722628 1-140
+ext/3d/skills/3dviz-pro-max/data/recipes/arm-workspace-singularity.json
+  s_34886dd96a3cf1::t_8584d4d180e67d 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/autonomous-planar-phase-portrait.json
+  s_34886dd96a3cf1::t_5e1e80f6fd8034 1-115
+ext/3d/skills/3dviz-pro-max/data/recipes/bicycle-drivetrain-ratio.json
+  s_34886dd96a3cf1::t_000f7ace6b1adf 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/big-cube-wide-turns.json
+  s_34886dd96a3cf1::t_4daba5430a9f00 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/binary-heap-operations.json
+  s_34886dd96a3cf1::t_93f0bd01a8b3d1 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/binomial-trial-lattice.json
+  s_34886dd96a3cf1::t_fe9b3e577ee9ce 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/bit-vector-smt-model-proof.json
+  s_34886dd96a3cf1::t_9c2a5026541376 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/bounded-maintenance-procedure-state.json
+  s_34886dd96a3cf1::t_77bec93107d6a0 1-129
+ext/3d/skills/3dviz-pro-max/data/recipes/brachial-plexus-routing.json
+  s_34886dd96a3cf1::t_dea8fc9772f6da 1-289
+ext/3d/skills/3dviz-pro-max/data/recipes/breadth-first-frontier.json
+  s_34886dd96a3cf1::t_2febd12bda237d 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/bridge-load-path-beam-model.json
+  s_34886dd96a3cf1::t_e166a4e0485011 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/build-dependency-order.json
+  s_34886dd96a3cf1::t_72090380435079 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/building-service-layers.json
+  s_34886dd96a3cf1::t_a106008c7f3f82 1-120
+ext/3d/skills/3dviz-pro-max/data/recipes/buoyancy-floating-equilibrium.json
+  s_34886dd96a3cf1::t_b137638e474bfb 1-140
+ext/3d/skills/3dviz-pro-max/data/recipes/burr-disassembly-order.json
+  s_34886dd96a3cf1::t_901fd69c6300f2 1-129
+ext/3d/skills/3dviz-pro-max/data/recipes/capillary-exchange-transport.json
+  s_34886dd96a3cf1::t_f9e7ce415f8ec0 1-259
+ext/3d/skills/3dviz-pro-max/data/recipes/cardiac-cycle-valves.json
+  s_34886dd96a3cf1::t_7610cbff228c01 1-317
+ext/3d/skills/3dviz-pro-max/data/recipes/cf-ocean-current-particle-playback.json
+  s_34886dd96a3cf1::t_59d2c2a99a11c9 1-129
+ext/3d/skills/3dviz-pro-max/data/recipes/cfd-field-playback.json
+  s_34886dd96a3cf1::t_47dfc6039b07cb 1-132
+ext/3d/skills/3dviz-pro-max/data/recipes/chirality-stereocenter.json
+  s_34886dd96a3cf1::t_15db6956b8a27b 1-212
+ext/3d/skills/3dviz-pro-max/data/recipes/citygml-stable-id-scenario-diff.json
+  s_34886dd96a3cf1::t_3bdf2a1a14c16f 1-128
+ext/3d/skills/3dviz-pro-max/data/recipes/closed-lane-car-following.json
+  s_34886dd96a3cf1::t_ec0ae6e83fa8d0 1-155
+ext/3d/skills/3dviz-pro-max/data/recipes/collision-momentum-lab.json
+  s_34886dd96a3cf1::t_94a1947a69d2ee 1-157
+ext/3d/skills/3dviz-pro-max/data/recipes/commutator-conjugate-tools.json
+  s_34886dd96a3cf1::t_f534bca4872437 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/conic-slicing.json
+  s_34886dd96a3cf1::t_bcd352628a4bf6 1-102
+ext/3d/skills/3dviz-pro-max/data/recipes/construction-sequence-playback.json
+  s_34886dd96a3cf1::t_d8f381c65e7b1a 1-153
+ext/3d/skills/3dviz-pro-max/data/recipes/convex-hull-construction.json
+  s_34886dd96a3cf1::t_02a71858b4b60f 1-143
+ext/3d/skills/3dviz-pro-max/data/recipes/coupled-gears.json
+  s_34886dd96a3cf1::t_0265dbd5cef6bf 1-121
+ext/3d/skills/3dviz-pro-max/data/recipes/courtyard-house-cutaway.json
+  s_34886dd96a3cf1::t_eb384efc0c4edb 1-119
+ext/3d/skills/3dviz-pro-max/data/recipes/covariance-ellipsoid-axes.json
+  s_34886dd96a3cf1::t_324bbbe1e1996f 1-156
+ext/3d/skills/3dviz-pro-max/data/recipes/cp-tucker-tensor-component-reconstruction.json
+  s_34886dd96a3cf1::t_c99ddaf94ff40f 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/critical-path-delay.json
+  s_34886dd96a3cf1::t_763feecfa3aaec 1-142
+ext/3d/skills/3dviz-pro-max/data/recipes/cross-product.json
+  s_34886dd96a3cf1::t_bc14a39f39e6ff 1-102
+ext/3d/skills/3dviz-pro-max/data/recipes/cryptographic-protocol-message-state.json
+  s_34886dd96a3cf1::t_84876216cd4953 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/cube-state-invariants.json
+  s_34886dd96a3cf1::t_0a8b5d4975ce00 1-147
+ext/3d/skills/3dviz-pro-max/data/recipes/cubic-unit-cell-accounting.json
+  s_34886dd96a3cf1::t_64617fb7b192c9 1-219
+ext/3d/skills/3dviz-pro-max/data/recipes/curl-circulation-loop.json
+  s_34886dd96a3cf1::t_973b2b1994a235 1-160
+ext/3d/skills/3dviz-pro-max/data/recipes/current-loop-magnetic-field.json
+  s_34886dd96a3cf1::t_34e7590355ce98 1-142
+ext/3d/skills/3dviz-pro-max/data/recipes/daylight-shading-study.json
+  s_34886dd96a3cf1::t_fb04c19ad053f2 1-138
+ext/3d/skills/3dviz-pro-max/data/recipes/delaunay-cell-partition.json
+  s_34886dd96a3cf1::t_c14b60441f7b10 1-155
+ext/3d/skills/3dviz-pro-max/data/recipes/dental-bite-moving-hinge-illustration.json
+  s_34886dd96a3cf1::t_c6f77d823c848c 1-138
+ext/3d/skills/3dviz-pro-max/data/recipes/deposited-protein-binding-site-inspection.json
+  s_34886dd96a3cf1::t_357eeb63d6a9bb 1-143
+ext/3d/skills/3dviz-pro-max/data/recipes/determinant-volume.json
+  s_34886dd96a3cf1::t_ff22fd1947b9c2 1-102
+ext/3d/skills/3dviz-pro-max/data/recipes/dicom-spatial-registration-landmark-residuals.json
+  s_34886dd96a3cf1::t_2daefdcad7b567 1-123
+ext/3d/skills/3dviz-pro-max/data/recipes/differential-drive-odometry.json
+  s_34886dd96a3cf1::t_965f26a14a4eeb 1-185
+ext/3d/skills/3dviz-pro-max/data/recipes/dijkstra-relaxation.json
+  s_34886dd96a3cf1::t_aa5376a34e3167 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/direct-turn-cube.json
+  s_34886dd96a3cf1::t_cad2a4c5816bf4 1-106
+ext/3d/skills/3dviz-pro-max/data/recipes/directional-derivative-surface.json
+  s_34886dd96a3cf1::t_2c78c5e10c6a54 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/divergence-flux-box.json
+  s_34886dd96a3cf1::t_1264b351317b2d 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/divergent-ridge-crust-age.json
+  s_34886dd96a3cf1::t_28503fefdea3c8 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/double-integral-columns.json
+  s_34886dd96a3cf1::t_a84f275c276d86 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/earth-tilt-seasons.json
+  s_34886dd96a3cf1::t_e1dfb457ea4dda 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/eclipse-shadow-cones.json
+  s_34886dd96a3cf1::t_7e64893c4ff3e1 1-184
+ext/3d/skills/3dviz-pro-max/data/recipes/eigenvector-invariant-directions.json
+  s_34886dd96a3cf1::t_b6273302f7b724 1-155
+ext/3d/skills/3dviz-pro-max/data/recipes/embedding-projection.json
+  s_34886dd96a3cf1::t_f8c5c2b2668fe4 1-94
+ext/3d/skills/3dviz-pro-max/data/recipes/enhanced-dicom-frame-dimension-inspector.json
+  s_34886dd96a3cf1::t_4d2a3e9719fc58 1-133
+ext/3d/skills/3dviz-pro-max/data/recipes/exact-cover-packing.json
+  s_34886dd96a3cf1::t_5aa12d6a69d6eb 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/expression-attention-rig.json
+  s_34886dd96a3cf1::t_139d75b115b0f3 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/fantasy-village-diorama.json
+  s_34886dd96a3cf1::t_112426100ece75 1-59
+ext/3d/skills/3dviz-pro-max/data/recipes/fft-finite-window-spectrum-reconstruction.json
+  s_34886dd96a3cf1::t_aa2cf8bfaba31c 1-150
+ext/3d/skills/3dviz-pro-max/data/recipes/finite-egress-network-capacity-playback.json
+  s_34886dd96a3cf1::t_88e08d23bbdea8 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/finite-state-machine.json
+  s_34886dd96a3cf1::t_12637c79284e1a 1-95
+ext/3d/skills/3dviz-pro-max/data/recipes/fisher-reaction-diffusion-front.json
+  s_34886dd96a3cf1::t_155497066cb395 1-128
+ext/3d/skills/3dviz-pro-max/data/recipes/flat-pack-assembly-sequence.json
+  s_34886dd96a3cf1::t_26654921fb4700 1-127
+ext/3d/skills/3dviz-pro-max/data/recipes/folding-desk-lamp.json
+  s_34886dd96a3cf1::t_72dfc8e702cafe 1-113
+ext/3d/skills/3dviz-pro-max/data/recipes/forced-damped-room-response.json
+  s_34886dd96a3cf1::t_fa98fcd8a538e1 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/fourier-harmonic-synthesis.json
+  s_34886dd96a3cf1::t_8c588e44e033e2 1-116
+ext/3d/skills/3dviz-pro-max/data/recipes/full-adder.json
+  s_34886dd96a3cf1::t_2fe34618618ade 1-84
+ext/3d/skills/3dviz-pro-max/data/recipes/garden-creature-patrol.json
+  s_34886dd96a3cf1::t_03011cede674f5 1-115
+ext/3d/skills/3dviz-pro-max/data/recipes/general-soft-body-boundary-test.json
+  s_34886dd96a3cf1::t_b60a09bda7b217 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/guided-layer-method-tutorial.json
+  s_34886dd96a3cf1::t_729e61b20d8329 1-147
+ext/3d/skills/3dviz-pro-max/data/recipes/gyroscope-precession.json
+  s_34886dd96a3cf1::t_1b3d18c00b9e20 1-199
+ext/3d/skills/3dviz-pro-max/data/recipes/hanoi-optimal-bound.json
+  s_34886dd96a3cf1::t_f4247979cf5914 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/heart-cutaway.json
+  s_34886dd96a3cf1::t_f2eae22389a45a 1-198
+ext/3d/skills/3dviz-pro-max/data/recipes/heat-rod-decay.json
+  s_34886dd96a3cf1::t_45001db3b47621 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/hepatic-portal-route.json
+  s_34886dd96a3cf1::t_e6d44769c71ccd 1-219
+ext/3d/skills/3dviz-pro-max/data/recipes/hessian-critical-points.json
+  s_34886dd96a3cf1::t_573d98bca9e1bb 1-142
+ext/3d/skills/3dviz-pro-max/data/recipes/historical-diorama.json
+  s_34886dd96a3cf1::t_7e90b899b8fe71 1-84
+ext/3d/skills/3dviz-pro-max/data/recipes/hydrostatic-depth-pressure.json
+  s_34886dd96a3cf1::t_207e4c398b1efe 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/imported-cube-state-solver-verification.json
+  s_34886dd96a3cf1::t_ad7d17a00d0bde 1-163
+ext/3d/skills/3dviz-pro-max/data/recipes/interference-diffraction-pattern.json
+  s_34886dd96a3cf1::t_9e2d1191b9bd29 1-155
+ext/3d/skills/3dviz-pro-max/data/recipes/inverse-kinematics-target.json
+  s_34886dd96a3cf1::t_cb4d2d36c40fe7 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/irrigation-finite-scenario-envelope.json
+  s_34886dd96a3cf1::t_8ecb38b61722ad 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/isotropic-seismic-plane-waves.json
+  s_34886dd96a3cf1::t_0f2883b27d50e6 1-167
+ext/3d/skills/3dviz-pro-max/data/recipes/job-shop-schedule-playback.json
+  s_34886dd96a3cf1::t_8f95a969226438 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/joint-pid-control.json
+  s_34886dd96a3cf1::t_c8cdcdd555e0a9 1-154
+ext/3d/skills/3dviz-pro-max/data/recipes/joint-trajectory-time-scaling.json
+  s_34886dd96a3cf1::t_5cdc71ba085dfd 1-152
+ext/3d/skills/3dviz-pro-max/data/recipes/karst-cave-network.json
+  s_34886dd96a3cf1::t_d46e409bc060c9 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/kepler-equal-area-orbit.json
+  s_34886dd96a3cf1::t_97f33e50e08891 1-133
+ext/3d/skills/3dviz-pro-max/data/recipes/kinetic-typography-stage.json
+  s_34886dd96a3cf1::t_217d685583b090 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/kmp-prefix-pattern-dfa.json
+  s_34886dd96a3cf1::t_57e568e66e5d8a 1-110
+ext/3d/skills/3dviz-pro-max/data/recipes/knee-layer-peel.json
+  s_34886dd96a3cf1::t_d97edc10fd6c38 1-171
+ext/3d/skills/3dviz-pro-max/data/recipes/lantern-keeper-puppet.json
+  s_34886dd96a3cf1::t_072f8f00ec2914 1-123
+ext/3d/skills/3dviz-pro-max/data/recipes/layered-atmosphere-absorption-ray.json
+  s_34886dd96a3cf1::t_0d8fc89ef94c4c 1-126
+ext/3d/skills/3dviz-pro-max/data/recipes/layered-attenuating-seismic-rays.json
+  s_34886dd96a3cf1::t_5649c18703b40d 1-157
+ext/3d/skills/3dviz-pro-max/data/recipes/layered-maze-navigation.json
+  s_34886dd96a3cf1::t_712d8753121a10 1-122
+ext/3d/skills/3dviz-pro-max/data/recipes/linear-transformation-3d.json
+  s_34886dd96a3cf1::t_4cdb1f30dda04f 1-127
+ext/3d/skills/3dviz-pro-max/data/recipes/loading-dock-resource-board.json
+  s_34886dd96a3cf1::t_c245e8e8b68af4 1-120
+ext/3d/skills/3dviz-pro-max/data/recipes/logic-gates.json
+  s_34886dd96a3cf1::t_995b2bd5109f60 1-94
+ext/3d/skills/3dviz-pro-max/data/recipes/mandelbrot-escape-orbit.json
+  s_34886dd96a3cf1::t_a7f709d193c3e4 1-115
+ext/3d/skills/3dviz-pro-max/data/recipes/map-projection-frames.json
+  s_34886dd96a3cf1::t_df560b1d73bac6 1-165
+ext/3d/skills/3dviz-pro-max/data/recipes/markov-chain-convergence.json
+  s_34886dd96a3cf1::t_127b5b900cfd45 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/mass-spring-cloth-contract.json
+  s_34886dd96a3cf1::t_f3134b7822123d 1-145
+ext/3d/skills/3dviz-pro-max/data/recipes/memory-allocation-fragmentation-trace.json
+  s_34886dd96a3cf1::t_3f3453507334d9 1-128
+ext/3d/skills/3dviz-pro-max/data/recipes/mesh-orientability-check.json
+  s_34886dd96a3cf1::t_4473071c7f1170 1-145
+ext/3d/skills/3dviz-pro-max/data/recipes/minkowski-clearance.json
+  s_34886dd96a3cf1::t_29cfcb313f2591 1-153
+ext/3d/skills/3dviz-pro-max/data/recipes/mobius-orientation-trace.json
+  s_34886dd96a3cf1::t_c1496a23b38d9d 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/modular-camera-rig.json
+  s_34886dd96a3cf1::t_ba39372b40d1f4 1-120
+ext/3d/skills/3dviz-pro-max/data/recipes/molecular-shape-comparison.json
+  s_34886dd96a3cf1::t_c469655cf70700 1-233
+ext/3d/skills/3dviz-pro-max/data/recipes/monte-carlo-volume.json
+  s_34886dd96a3cf1::t_05e7ea35505018 1-143
+ext/3d/skills/3dviz-pro-max/data/recipes/moon-phase-observer.json
+  s_34886dd96a3cf1::t_160fd672a2e535 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/moulded-enclosure-draft.json
+  s_34886dd96a3cf1::t_798af395b7f67a 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/multi-head-attention-comparison.json
+  s_34886dd96a3cf1::t_ec768a5ffbeac7 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/musculoskeletal-lever.json
+  s_34886dd96a3cf1::t_4c58f473e79dc2 1-257
+ext/3d/skills/3dviz-pro-max/data/recipes/museum-route-object-inspection.json
+  s_34886dd96a3cf1::t_e46ab28df51aad 1-185
+ext/3d/skills/3dviz-pro-max/data/recipes/museum-visitor-evaluation-playback.json
+  s_34886dd96a3cf1::t_7b094d89a5139f 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/music-structure-spatial-mapping.json
+  s_34886dd96a3cf1::t_3eed0652dd6581 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/natural-deduction-scope-tree.json
+  s_34886dd96a3cf1::t_b5cf95b1721af0 1-109
+ext/3d/skills/3dviz-pro-max/data/recipes/newton-cubic-root-basin-inspector.json
+  s_34886dd96a3cf1::t_95c5bf4126258a 1-138
+ext/3d/skills/3dviz-pro-max/data/recipes/night-market-street.json
+  s_34886dd96a3cf1::t_c62679c8872633 1-145
+ext/3d/skills/3dviz-pro-max/data/recipes/normal-density-window.json
+  s_34886dd96a3cf1::t_a6c37cdaeadff6 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/nozzle-continuity.json
+  s_34886dd96a3cf1::t_97f4c59c5bc66c 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/observer-frame-constellation-playback.json
+  s_34886dd96a3cf1::t_ea0d7b382f6945 1-133
+ext/3d/skills/3dviz-pro-max/data/recipes/open-signal-queue-network.json
+  s_34886dd96a3cf1::t_750ee6eddb12dc 1-129
+ext/3d/skills/3dviz-pro-max/data/recipes/orbital-elements-explorer.json
+  s_34886dd96a3cf1::t_d64ea650883fca 1-141
+ext/3d/skills/3dviz-pro-max/data/recipes/orbital-isosurface-phase-probability.json
+  s_34886dd96a3cf1::t_3d62d48107bc71 1-152
+ext/3d/skills/3dviz-pro-max/data/recipes/orbital-reference-frames.json
+  s_34886dd96a3cf1::t_d641f43fddca13 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/orthogonal-projection-residual.json
+  s_34886dd96a3cf1::t_b6b5b6c1324fdf 1-142
+ext/3d/skills/3dviz-pro-max/data/recipes/pallet-load-build.json
+  s_34886dd96a3cf1::t_44d2e2a597aeab 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/parcel-sorter-events.json
+  s_34886dd96a3cf1::t_0d0e3fce86b64d 1-112
+ext/3d/skills/3dviz-pro-max/data/recipes/periodic-trajectory-temporal-unwrapping.json
+  s_34886dd96a3cf1::t_612677ea42b80c 1-115
+ext/3d/skills/3dviz-pro-max/data/recipes/permutation-cycles.json
+  s_34886dd96a3cf1::t_e7e8ff34387ab9 1-105
+ext/3d/skills/3dviz-pro-max/data/recipes/petri-net-weighted-firing.json
+  s_34886dd96a3cf1::t_345fa037a87f44 1-109
+ext/3d/skills/3dviz-pro-max/data/recipes/pipeline-throughput.json
+  s_34886dd96a3cf1::t_fea2bee252f06f 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/planar-refraction-ray.json
+  s_34886dd96a3cf1::t_cfbde9e73a4103 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/point-charge-field-superposition.json
+  s_34886dd96a3cf1::t_53cd1f1a98a315 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/polarization-malus.json
+  s_34886dd96a3cf1::t_2d9b046edb41b1 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/polycrystal-slip-planes.json
+  s_34886dd96a3cf1::t_5c0db817634eff 1-300
+ext/3d/skills/3dviz-pro-max/data/recipes/polyhedron-net.json
+  s_34886dd96a3cf1::t_77b3d226f2bf16 1-105
+ext/3d/skills/3dviz-pro-max/data/recipes/portable-speaker-exploded.json
+  s_34886dd96a3cf1::t_c11bf9cc3b90db 1-120
+ext/3d/skills/3dviz-pro-max/data/recipes/predator-prey-phase-time.json
+  s_34886dd96a3cf1::t_5572381186f8ec 1-145
+ext/3d/skills/3dviz-pro-max/data/recipes/projectile-trajectory.json
+  s_34886dd96a3cf1::t_f543808ab026e3 1-125
+ext/3d/skills/3dviz-pro-max/data/recipes/protein-secondary-structure.json
+  s_34886dd96a3cf1::t_087ddb471dcc42 1-216
+ext/3d/skills/3dviz-pro-max/data/recipes/pyraminx-legal-move-state.json
+  s_34886dd96a3cf1::t_f854ca40642842 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/quadratic-julia-escape-inspector.json
+  s_34886dd96a3cf1::t_71824fe8f30523 1-144
+ext/3d/skills/3dviz-pro-max/data/recipes/rag-retrieval-provenance.json
+  s_34886dd96a3cf1::t_41f637e9857d43 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/reaction-coordinate-energy-profile.json
+  s_34886dd96a3cf1::t_d8e9a5ae6be404 1-114
+ext/3d/skills/3dviz-pro-max/data/recipes/reactive-trajectory-topology-change.json
+  s_34886dd96a3cf1::t_2384113cc29990 1-116
+ext/3d/skills/3dviz-pro-max/data/recipes/reconciliation-control-loop.json
+  s_34886dd96a3cf1::t_30ad0808364d93 1-140
+ext/3d/skills/3dviz-pro-max/data/recipes/rectangular-room-normal-modes.json
+  s_34886dd96a3cf1::t_e67a1f9c40e368 1-174
+ext/3d/skills/3dviz-pro-max/data/recipes/recursion-call-stack.json
+  s_34886dd96a3cf1::t_a5ae5cbf1a93ce 1-149
+ext/3d/skills/3dviz-pro-max/data/recipes/replicated-log-consensus.json
+  s_34886dd96a3cf1::t_1176d1b231e506 1-141
+ext/3d/skills/3dviz-pro-max/data/recipes/reversible-branching-storybook-scene.json
+  s_34886dd96a3cf1::t_c8d2eb3dc85555 1-176
+ext/3d/skills/3dviz-pro-max/data/recipes/ribbon-motion-sculpture.json
+  s_34886dd96a3cf1::t_5c7541bd7ee0eb 1-110
+ext/3d/skills/3dviz-pro-max/data/recipes/riemann-sphere-reciprocal-map.json
+  s_34886dd96a3cf1::t_3035cf2a376314 1-114
+ext/3d/skills/3dviz-pro-max/data/recipes/robot-arm-forward-frames.json
+  s_34886dd96a3cf1::t_e52b1b49959bca 1-121
+ext/3d/skills/3dviz-pro-max/data/recipes/robot-contact-task-execution.json
+  s_34886dd96a3cf1::t_e3b83249d1035b 1-149
+ext/3d/skills/3dviz-pro-max/data/recipes/rolling-inertia-race.json
+  s_34886dd96a3cf1::t_69c79129a10687 1-155
+ext/3d/skills/3dviz-pro-max/data/recipes/room-first-reflection-paths.json
+  s_34886dd96a3cf1::t_4f5c4697f97e32 1-115
+ext/3d/skills/3dviz-pro-max/data/recipes/root-zone-irrigation-budget.json
+  s_34886dd96a3cf1::t_058962dd89aff7 1-146
+ext/3d/skills/3dviz-pro-max/data/recipes/saddle-node-normal-form-branch-time.json
+  s_34886dd96a3cf1::t_4d920d608ca716 1-135
+ext/3d/skills/3dviz-pro-max/data/recipes/sampling-mean-distribution.json
+  s_34886dd96a3cf1::t_53e8454f6c3906 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/sarcomere-sliding-filaments.json
+  s_34886dd96a3cf1::t_fce3ce770d6721 1-198
+ext/3d/skills/3dviz-pro-max/data/recipes/sat-model-resolution-refutation.json
+  s_34886dd96a3cf1::t_6f2ca2a4c34a9e 1-110
+ext/3d/skills/3dviz-pro-max/data/recipes/secondary-motion-chain.json
+  s_34886dd96a3cf1::t_82f407e96cdab0 1-135
+ext/3d/skills/3dviz-pro-max/data/recipes/sensorthings-telemetry-freshness-sync.json
+  s_34886dd96a3cf1::t_20c616acf38c17 1-128
+ext/3d/skills/3dviz-pro-max/data/recipes/service-graph.json
+  s_34886dd96a3cf1::t_68b6172e31cd56 1-94
+ext/3d/skills/3dviz-pro-max/data/recipes/setup-hold-timing.json
+  s_34886dd96a3cf1::t_3b5c55de565e2a 1-153
+ext/3d/skills/3dviz-pro-max/data/recipes/simple-pendulum.json
+  s_34886dd96a3cf1::t_9be0ec39d0fe79 1-122
+ext/3d/skills/3dviz-pro-max/data/recipes/single-attention-head-aggregation.json
+  s_34886dd96a3cf1::t_b6c37b3225bc53 1-141
+ext/3d/skills/3dviz-pro-max/data/recipes/single-qubit-bloch-ball.json
+  s_34886dd96a3cf1::t_dbb929881a07e8 1-118
+ext/3d/skills/3dviz-pro-max/data/recipes/single-qubit-channel-map.json
+  s_34886dd96a3cf1::t_1765ac223d4158 1-132
+ext/3d/skills/3dviz-pro-max/data/recipes/skeletal-hierarchy.json
+  s_34886dd96a3cf1::t_6a56dc6e99cf5f 1-180
+ext/3d/skills/3dviz-pro-max/data/recipes/skull-foramina-exploded-route-atlas.json
+  s_34886dd96a3cf1::t_bb7c11012a3903 1-123
+ext/3d/skills/3dviz-pro-max/data/recipes/sky-archipelago-world.json
+  s_34886dd96a3cf1::t_022a70ef041107 1-144
+ext/3d/skills/3dviz-pro-max/data/recipes/sliding-block-escape.json
+  s_34886dd96a3cf1::t_f1da8cf6b9e22f 1-112
+ext/3d/skills/3dviz-pro-max/data/recipes/small-neural-forward-activations.json
+  s_34886dd96a3cf1::t_780f6717cb1d37 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/smt-arithmetic-model-status.json
+  s_34886dd96a3cf1::t_679d917891bb1b 1-120
+ext/3d/skills/3dviz-pro-max/data/recipes/solid-of-revolution.json
+  s_34886dd96a3cf1::t_a787fd2778569d 1-103
+ext/3d/skills/3dviz-pro-max/data/recipes/spectral-transition-orbital-inspector.json
+  s_34886dd96a3cf1::t_32ce7fff43d98a 1-116
+ext/3d/skills/3dviz-pro-max/data/recipes/square-dihedral-actions.json
+  s_34886dd96a3cf1::t_cabf1b864ddae6 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/stable-merge-sort-trace.json
+  s_34886dd96a3cf1::t_f0e1ffbdeaf5a6 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/stage-previsualization-cue-stack.json
+  s_34886dd96a3cf1::t_5be34383fbe0e4 1-137
+ext/3d/skills/3dviz-pro-max/data/recipes/stair-flight-geometry.json
+  s_34886dd96a3cf1::t_c1f5b0507d667e 1-150
+ext/3d/skills/3dviz-pro-max/data/recipes/standing-string-modes.json
+  s_34886dd96a3cf1::t_4bd3159b44c85b 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/stellar-parallax-baseline.json
+  s_34886dd96a3cf1::t_f9209b20adf00a 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/streamflow-forecast-playback.json
+  s_34886dd96a3cf1::t_ed626fec44a5ae 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/studio-furniture-layout.json
+  s_34886dd96a3cf1::t_80905d0a834e2e 1-112
+ext/3d/skills/3dviz-pro-max/data/recipes/supplied-brain-atlas-region-inspection.json
+  s_34886dd96a3cf1::t_f2c749d74e9522 1-139
+ext/3d/skills/3dviz-pro-max/data/recipes/supplied-opensim-muscle-wrap-path-playback.json
+  s_34886dd96a3cf1::t_83452c82614389 1-128
+ext/3d/skills/3dviz-pro-max/data/recipes/svd-sphere-to-ellipsoid.json
+  s_34886dd96a3cf1::t_1218c2cd1ac54d 1-143
+ext/3d/skills/3dviz-pro-max/data/recipes/symmetry-operations-tolerance.json
+  s_34886dd96a3cf1::t_954f8b66e05acc 1-151
+ext/3d/skills/3dviz-pro-max/data/recipes/terrain-contour-slices.json
+  s_34886dd96a3cf1::t_21e25b7dafb647 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/terrain-island.json
+  s_34886dd96a3cf1::t_5451c494a958f5 1-123
+ext/3d/skills/3dviz-pro-max/data/recipes/three-qubit-ghz-correlations.json
+  s_34886dd96a3cf1::t_4ac8630776162d 1-134
+ext/3d/skills/3dviz-pro-max/data/recipes/timed-colored-petri-net.json
+  s_34886dd96a3cf1::t_91f4d75e679b25 1-129
+ext/3d/skills/3dviz-pro-max/data/recipes/torque-driven-four-bar-dynamics.json
+  s_34886dd96a3cf1::t_1826ececfc9942 1-135
+ext/3d/skills/3dviz-pro-max/data/recipes/torus-euler-cells.json
+  s_34886dd96a3cf1::t_1bcacea769fd49 1-107
+ext/3d/skills/3dviz-pro-max/data/recipes/training-trajectory-checkpoint-inspector.json
+  s_34886dd96a3cf1::t_fa0f5c46820d02 1-145
+ext/3d/skills/3dviz-pro-max/data/recipes/trefoil-knot-diagram.json
+  s_34886dd96a3cf1::t_66b40bc37d8067 1-131
+ext/3d/skills/3dviz-pro-max/data/recipes/twisty-cube-3x3-face-turns.json
+  s_34886dd96a3cf1::t_e763197b775e7c 1-101
+ext/3d/skills/3dviz-pro-max/data/recipes/twisty-mechanism-cutaway.json
+  s_34886dd96a3cf1::t_8a16ba7573ffb2 1-140
+ext/3d/skills/3dviz-pro-max/data/recipes/two-parameter-loss-slice-gradient.json
+  s_34886dd96a3cf1::t_767281d39360f4 1-130
+ext/3d/skills/3dviz-pro-max/data/recipes/two-qubit-bell-correlations.json
+  s_34886dd96a3cf1::t_36665a6249021e 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/two-qubit-mixed-state-entanglement.json
+  s_34886dd96a3cf1::t_34a6ac2420b18e 1-143
+ext/3d/skills/3dviz-pro-max/data/recipes/union-find-mst.json
+  s_34886dd96a3cf1::t_42dfc51c0c1ad5 1-148
+ext/3d/skills/3dviz-pro-max/data/recipes/vector-field-integration.json
+  s_34886dd96a3cf1::t_d3b7f3609fba9d 1-153
+ext/3d/skills/3dviz-pro-max/data/recipes/ventilation-pressure-phases.json
+  s_34886dd96a3cf1::t_10e46da1457ba7 1-225
+ext/3d/skills/3dviz-pro-max/data/recipes/versioned-story-save-migration.json
+  s_34886dd96a3cf1::t_c56fa57341f8b8 1-136
+ext/3d/skills/3dviz-pro-max/data/recipes/vertebral-column-mechanics.json
+  s_34886dd96a3cf1::t_313d54ede3753e 1-251
+ext/3d/skills/3dviz-pro-max/data/recipes/vessel-radius-resistance.json
+  s_34886dd96a3cf1::t_85c76e8aa95089 1-207
+ext/3d/skills/3dviz-pro-max/data/recipes/voxel-packing-tray.json
+  s_34886dd96a3cf1::t_3ca031086e18a3 1-113
+ext/3d/skills/3dviz-pro-max/data/recipes/wait-for-deadlock-cycle.json
+  s_34886dd96a3cf1::t_4cf8a190e85a6f 1-109
+ext/3d/skills/3dviz-pro-max/data/recipes/warehouse-pick-tour.json
+  s_34886dd96a3cf1::t_9be1e64118cad6 1-122
+ext/3d/skills/3dviz-pro-max/data/recipes/water-hydrogen-bond-network.json
+  s_34886dd96a3cf1::t_8754eff2c3d217 1-187
+ext/3d/skills/3dviz-pro-max/data/recipes/watershed-flow-accumulation.json
+  s_34886dd96a3cf1::t_67921fa6fe7ac9 1-153
+ext/3d/skills/3dviz-pro-max/data/recipes/winged-flight-cycle.json
+  s_34886dd96a3cf1::t_d1971ec1891e80 1-139
+ext/3d/skills/3dviz-pro-max/data/recipes/xr-ar-museum-placement-uncertainty.json
+  s_34886dd96a3cf1::t_f510cfa5e5f2a6 1-138
+ext/3d/skills/3dviz-pro-max/data/recipes/xr-museum-world-scale-teleport.json
+  s_34886dd96a3cf1::t_12035e80e1b7ca 1-135
+ext/3d/skills/3dviz-pro-max/data/recipes/xr-two-hand-product-manipulation.json
+  s_34886dd96a3cf1::t_d91cce22171d52 1-129
+ext/3d/skills/3dviz-pro-max/data/sources.json
+  s_34886dd96a3cf1::t_e3455673105265 1-4512
+ext/3d/skills/3dviz-pro-max/references/blender-threejs-handoff.md
+  s_34886dd96a3cf1::t_db47544775daea 1-72
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/abstract-systems-data.md
+  s_34886dd96a3cf1::t_a7b2de50cec577 1-32
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/algorithms-data-structures.md
+  s_34886dd96a3cf1::t_9c738ca4b8be5e 1-17
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/anatomy-structures.md
+  s_34886dd96a3cf1::t_002d20bcf1611d 1-19
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/architecture-interiors.md
+  s_34886dd96a3cf1::t_c0bf05090d5bf2 1-26
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/astronomy-space.md
+  s_34886dd96a3cf1::t_28fe1c046e5d64 1-15
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/calculus-fields.md
+  s_34886dd96a3cf1::t_ff29dd57135564 1-26
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/characters-motion-art.md
+  s_34886dd96a3cf1::t_cefc7702c52ff8 1-20
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/earth-environment.md
+  s_34886dd96a3cf1::t_5be8903e29e447 1-22
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/environments-dioramas.md
+  s_34886dd96a3cf1::t_bafa2d6b4cbb7e 1-24
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/linear-algebra.md
+  s_34886dd96a3cf1::t_54a2cd4a58f662 1-26
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/logic-circuits.md
+  s_34886dd96a3cf1::t_80635d11fbd66c 1-18
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/molecules-materials.md
+  s_34886dd96a3cf1::t_40ac214a381372 1-20
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/operations-logistics.md
+  s_34886dd96a3cf1::t_ac63f463048e11 1-21
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/physiology-biomechanics.md
+  s_34886dd96a3cf1::t_e48ed8d9e3783d 1-16
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/probability-statistics.md
+  s_34886dd96a3cf1::t_6389aae87dc67b 1-14
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/products-assemblies.md
+  s_34886dd96a3cf1::t_7732e13360c7e0 1-17
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/rigid-mechanics.md
+  s_34886dd96a3cf1::t_dfa4a1ccf8f0cf 1-18
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/robotics-control.md
+  s_34886dd96a3cf1::t_6368b2c3825a83 1-16
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/soft-fluid-thermal.md
+  s_34886dd96a3cf1::t_b093c5359a3d3d 1-15
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/solid-geometry.md
+  s_34886dd96a3cf1::t_f4de0f715086b9 1-14
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/spatial-puzzles.md
+  s_34886dd96a3cf1::t_802806f72434a0 1-15
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/topology-symmetry.md
+  s_34886dd96a3cf1::t_81f30c3a4fd9ed 1-16
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/twisty-puzzles.md
+  s_34886dd96a3cf1::t_fb3a926a3d1490 1-18
+ext/3d/skills/3dviz-pro-max/references/catalog-directions/waves-optics-fields.md
+  s_34886dd96a3cf1::t_8ad3e76bbfbb3f 1-27
+ext/3d/skills/3dviz-pro-max/references/catalog-index.md
+  s_34886dd96a3cf1::t_a6802208b63342 1-60
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/blueprint.md
+  s_34886dd96a3cf1::t_93bb96413c08ff 1-30
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/composition-profile.md
+  s_34886dd96a3cf1::t_a85bb4e67cc6ac 1-16
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/domain-validation.md
+  s_34886dd96a3cf1::t_4b8eccae7233c5 1-83
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/geometry-profile.md
+  s_34886dd96a3cf1::t_f71e23f0e92249 1-20
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/inspection-pattern.md
+  s_34886dd96a3cf1::t_5b02f734337ae4 1-19
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/interaction-profile.md
+  s_34886dd96a3cf1::t_a30815e913d4b7 1-19
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/lighting-profile.md
+  s_34886dd96a3cf1::t_6bd1a9f734a782 1-30
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/material-profile.md
+  s_34886dd96a3cf1::t_dba1a62045895a 1-28
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/motion-profile.md
+  s_34886dd96a3cf1::t_dbf98b87abd381 1-20
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/object-archetype.md
+  s_34886dd96a3cf1::t_f575d36cbf7844 1-27
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/output-profile.md
+  s_34886dd96a3cf1::t_8ad381b49ecee2 1-20
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/physical-behavior.md
+  s_34886dd96a3cf1::t_53cc314c651ab6 1-27
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/presentation-profile.md
+  s_34886dd96a3cf1::t_c4f02e892ecaaa 1-16
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/reasoning-rule.md
+  s_34886dd96a3cf1::t_d9ab772a453cd5 1-107
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/style-profile.md
+  s_34886dd96a3cf1::t_12fb3eab1c901d 1-45
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/theme-profile.md
+  s_34886dd96a3cf1::t_73c505abc6a7b6 1-26
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/tool-adapter.md
+  s_34886dd96a3cf1::t_a9d0ca726510fb 1-36
+ext/3d/skills/3dviz-pro-max/references/catalog-knowledge/validation-profile.md
+  s_34886dd96a3cf1::t_4682be8b93871f 1-15
+ext/3d/skills/3dviz-pro-max/references/design-synthesis.md
+  s_34886dd96a3cf1::t_8c02aff30188a4 1-36
+ext/3d/skills/3dviz-pro-max/references/lighting-direction-and-scale.md
+  s_34886dd96a3cf1::t_d226857c222839 1-76
+ext/3d/skills/3dviz-pro-max/references/motion-and-state.md
+  s_34886dd96a3cf1::t_9fb9e986b7dcda 1-21
+ext/3d/skills/3dviz-pro-max/references/object-craft.md
+  s_34886dd96a3cf1::t_5817cff0b04136 1-145
+ext/3d/skills/3dviz-pro-max/references/object-reasoning.md
+  s_34886dd96a3cf1::t_1525710167e61c 1-123
+ext/3d/skills/3dviz-pro-max/references/physical-interaction.md
+  s_34886dd96a3cf1::t_7c65e73603d9cc 1-66
+ext/3d/skills/3dviz-pro-max/references/reasoning-and-checks.md
+  s_34886dd96a3cf1::t_4b28504deaa7d4 1-43
+ext/3d/skills/3dviz-pro-max/references/research-and-truth.md
+  s_34886dd96a3cf1::t_9905d860589167 1-19
+ext/3d/skills/3dviz-pro-max/references/subject-clarity-and-motion.md
+  s_34886dd96a3cf1::t_7bf3c60f26b34c 1-83
+ext/3d/skills/3dviz-pro-max/scripts/blender_locate.py
+  s_34886dd96a3cf1::t_4e80de10b3bdb8 1-67
+ext/3d/skills/3dviz-pro-max/scripts/capture.py
+  s_34886dd96a3cf1::t_96aba828637fa1 1-324
+ext/3d/skills/3dviz-pro-max/scripts/capture_view_quality.py
+  s_34886dd96a3cf1::t_c69fcaf9bf5fe2 1-208
+ext/3d/skills/3dviz-pro-max/scripts/catalog.py
+  s_34886dd96a3cf1::t_6c2750aa7555c0 1-67
+ext/3d/skills/3dviz-pro-max/scripts/design-context.py
+  s_34886dd96a3cf1::t_171914e68e60c4 1-118
+ext/3d/skills/3dviz-pro-max/scripts/hero-tier.py
+  s_34886dd96a3cf1::t_e3601ad5572318 1-214
+ext/3d/skills/3dviz-pro-max/scripts/host-probe.py
+  s_34886dd96a3cf1::t_c85b76b62cc1a9 1-203
+ext/3d/skills/3dviz-pro-max/scripts/manifest_contract.py
+  s_34886dd96a3cf1::t_f64043d433c814 1-81
+ext/3d/skills/3dviz-pro-max/scripts/quality_brief.py
+  s_34886dd96a3cf1::t_209068292bbb14 1-154
+ext/3d/skills/3dviz-pro-max/scripts/record_layout.py
+  s_34886dd96a3cf1::t_fa88dc1bc47904 1-31
+ext/3d/skills/3dviz-pro-max/scripts/resolve.py
+  s_34886dd96a3cf1::t_df77442b250232 1-89
+ext/3d/skills/3dviz-pro-max/scripts/search.py
+  s_34886dd96a3cf1::t_13a4a25442bd05 1-123
+ext/3d/skills/3dviz-pro-max/templates/README.md
+  s_34886dd96a3cf1::t_fbf4b92d98c3ae 1-43
+ext/3d/skills/3dviz-pro-max/templates/checklists/inspection-per-frame.md
+  s_34886dd96a3cf1::t_4a9df2f8198696 1-72
+ext/3d/skills/3dviz-pro-max/templates/checklists/visual-anti-slop.md
+  s_34886dd96a3cf1::t_0c638cdee1b089 1-74
+ext/3d/skills/3dviz-pro-max/templates/docs/design-system.md
+  s_34886dd96a3cf1::t_f29dff0f1e61ee 1-88
+ext/3d/skills/3dviz-pro-max/templates/docs/scene-spec.json
+  s_34886dd96a3cf1::t_f4f0ef94ef875e 1-60
+ext/3d/skills/3dviz-pro-max/templates/docs/validation-report.md
+  s_34886dd96a3cf1::t_d6d3c03e030892 1-49
+ext/3d/skills/3dviz-pro-max/templates/kits/README.md
+  s_34886dd96a3cf1::t_176566095983f3 1-299
+ext/3d/skills/3dviz-pro-max/templates/kits/_harness/blueprint-views.js
+  s_34886dd96a3cf1::t_50a944cb93ea09 1-150
+ext/3d/skills/3dviz-pro-max/templates/kits/_harness/export-glb.js
+  s_34886dd96a3cf1::t_f25c84483a27c9 1-95
+ext/3d/skills/3dviz-pro-max/templates/kits/_harness/index.html
+  s_34886dd96a3cf1::t_ee0ecaabb8228c 1-27
+ext/3d/skills/3dviz-pro-max/templates/kits/_harness/main.js
+  s_34886dd96a3cf1::t_cc2ee581586856 1-144
+ext/3d/skills/3dviz-pro-max/templates/kits/_harness/viewer-contract.js
+  s_34886dd96a3cf1::t_24c117df2ed94f 1-32
+ext/3d/skills/3dviz-pro-max/templates/kits/blender/export-hero-tier.py
+  s_34886dd96a3cf1::t_a01505209666e3 1-295
+ext/3d/skills/3dviz-pro-max/templates/kits/blender/export-village-assets.py
+  s_34886dd96a3cf1::t_6057c358ccd537 1-257
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/long-hall.js
+  s_34886dd96a3cf1::t_32d5ea89189b81 1-162
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/market-stall.js
+  s_34886dd96a3cf1::t_28a052d85624da 1-169
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/round-tower.js
+  s_34886dd96a3cf1::t_9ebba0e5135e0d 1-164
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/stone-bridge.js
+  s_34886dd96a3cf1::t_83555f4ad43022 1-154
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/timber-cottage.js
+  s_34886dd96a3cf1::t_9989b7d91df2fe 1-199
+ext/3d/skills/3dviz-pro-max/templates/kits/buildings/watermill.js
+  s_34886dd96a3cf1::t_53000d47a8b4db 1-200
+ext/3d/skills/3dviz-pro-max/templates/kits/creatures/biped-walker.js
+  s_34886dd96a3cf1::t_44e9dd4e64efec 1-166
+ext/3d/skills/3dviz-pro-max/templates/kits/creatures/quadruped-walker.js
+  s_34886dd96a3cf1::t_d73fa93b7bb12b 1-167
+ext/3d/skills/3dviz-pro-max/templates/kits/gltf/iron-lantern.js
+  s_34886dd96a3cf1::t_0f7106caf6535a 1-54
+ext/3d/skills/3dviz-pro-max/templates/kits/gltf/stone-guildhall.js
+  s_34886dd96a3cf1::t_38720e86578017 1-55
+ext/3d/skills/3dviz-pro-max/templates/kits/gltf/timber-cottage-t3.js
+  s_34886dd96a3cf1::t_db630c94d80ba1 1-58
+ext/3d/skills/3dviz-pro-max/templates/kits/gltf/watermill-t3.js
+  s_34886dd96a3cf1::t_c67466450c4097 1-60
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-core.js
+  s_34886dd96a3cf1::t_fafd2630194885 1-193
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-lod.js
+  s_34886dd96a3cf1::t_7b0df1fb3d01db 1-91
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-surface-ao.js
+  s_34886dd96a3cf1::t_9df0272e4d3acb 1-200
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-surface-draw-organic.js
+  s_34886dd96a3cf1::t_77cb5f8b1d6cb9 1-42
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-surface-draw.js
+  s_34886dd96a3cf1::t_56a8372782f958 1-192
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-surface.js
+  s_34886dd96a3cf1::t_bb0a68ebaad495 1-200
+ext/3d/skills/3dviz-pro-max/templates/kits/kit-walk.js
+  s_34886dd96a3cf1::t_322aaabe17a4cf 1-58
+ext/3d/skills/3dviz-pro-max/templates/kits/layout/village-layout.js
+  s_34886dd96a3cf1::t_fef44f83b33d9f 1-155
+ext/3d/skills/3dviz-pro-max/templates/kits/nature/reeds.js
+  s_34886dd96a3cf1::t_d860a63c0d91a2 1-132
+ext/3d/skills/3dviz-pro-max/templates/kits/nature/rock-cluster.js
+  s_34886dd96a3cf1::t_20bf7dac5ae2cc 1-115
+ext/3d/skills/3dviz-pro-max/templates/kits/nature/tree-conifer.js
+  s_34886dd96a3cf1::t_5349b71ab9b37b 1-124
+ext/3d/skills/3dviz-pro-max/templates/kits/nature/tree-round.js
+  s_34886dd96a3cf1::t_c28e21e6e74236 1-132
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/bevelled-box.js
+  s_34886dd96a3cf1::t_c475a7e217cc6b 1-48
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/chimney.js
+  s_34886dd96a3cf1::t_c7f753fbc7a452 1-60
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/door-with-step.js
+  s_34886dd96a3cf1::t_e0fad5d07006c4 1-88
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/inset-window.js
+  s_34886dd96a3cf1::t_1216643b4f4fc8 1-84
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/railing.js
+  s_34886dd96a3cf1::t_a09c962272448e 1-73
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/roof-tile-strip.js
+  s_34886dd96a3cf1::t_a0ccad99340cfc 1-56
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/sign.js
+  s_34886dd96a3cf1::t_04213577dbb20c 1-71
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/stairs.js
+  s_34886dd96a3cf1::t_c598ba7a8258cf 1-56
+ext/3d/skills/3dviz-pro-max/templates/kits/primitives/timber-frame.js
+  s_34886dd96a3cf1::t_bf0119c4aefdb4 1-71
+ext/3d/skills/3dviz-pro-max/templates/kits/props/barrel.js
+  s_34886dd96a3cf1::t_f7ed5bf73d4ff5 1-104
+ext/3d/skills/3dviz-pro-max/templates/kits/props/cart.js
+  s_34886dd96a3cf1::t_2aaf3711eb6cb2 1-134
+ext/3d/skills/3dviz-pro-max/templates/kits/props/clothesline.js
+  s_34886dd96a3cf1::t_faaf1969c15741 1-93
+ext/3d/skills/3dviz-pro-max/templates/kits/props/crate.js
+  s_34886dd96a3cf1::t_73eacdc66826a5 1-112
+ext/3d/skills/3dviz-pro-max/templates/kits/props/fence-run.js
+  s_34886dd96a3cf1::t_6c3bfc5ad30c91 1-93
+ext/3d/skills/3dviz-pro-max/templates/kits/props/lantern-post.js
+  s_34886dd96a3cf1::t_77d47ee6423cc6 1-142
+ext/3d/skills/3dviz-pro-max/templates/kits/props/signboard.js
+  s_34886dd96a3cf1::t_860494682baec3 1-123
+ext/3d/skills/3dviz-pro-max/templates/kits/props/well.js
+  s_34886dd96a3cf1::t_95a53a40ad1d2e 1-144
+ext/3d/skills/3dviz-pro-max/templates/rigs/camera-orbit-follow.js
+  s_34886dd96a3cf1::t_cc1e5ee165786b 1-94
+ext/3d/skills/3dviz-pro-max/templates/rigs/lighting-night-lantern.js
+  s_34886dd96a3cf1::t_698520da9227e3 1-74
+ext/3d/skills/3dviz-pro-max/templates/rigs/lighting-studio.js
+  s_34886dd96a3cf1::t_44ab1ee4e8fd33 1-71
+ext/3d/skills/3dviz-pro-max/templates/rigs/lighting-sun.js
+  s_34886dd96a3cf1::t_a9f39c4e0a489e 1-70
+ext/3d/skills/3dviz-pro-max/templates/rigs/post-stack.js
+  s_34886dd96a3cf1::t_6e085cdab84f79 1-80
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/README.md
+  s_34886dd96a3cf1::t_0ba81b82d569f5 1-76
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/index.html
+  s_34886dd96a3cf1::t_5bc85984c88670 1-32
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/main.js
+  s_34886dd96a3cf1::t_4bbacdcbec829f 1-130
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/package.json
+  s_34886dd96a3cf1::t_9243f819bdb259 1-17
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/scene.js
+  s_34886dd96a3cf1::t_15fc5f2ea4bcac 1-104
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/style.css
+  s_34886dd96a3cf1::t_8a5bc642015cbe 1-34
+ext/3d/skills/3dviz-pro-max/templates/scaffold-vite-threejs/viewer-contract.js
+  s_34886dd96a3cf1::t_a92cd6e395f458 1-32
+ext/frontend/ABOUT
+  s_34886dd96a3cf1::t_2e7c89ee14db75 1
+ext/frontend/skills/ui-ux-pro-max/LICENSE
+  s_34886dd96a3cf1::t_d1e7606f41b20e 1-21
+ext/frontend/skills/ui-ux-pro-max/SKILL.md
+  s_34886dd96a3cf1::t_648a434789f899 1-214
+ext/frontend/skills/ui-ux-pro-max/UPSTREAM.json
+  s_34886dd96a3cf1::t_cb1bfe042f9827 1-9
+ext/frontend/skills/ui-ux-pro-max/data/app-interface.csv
+  s_34886dd96a3cf1::t_c473a1c08bf084 1-33
+ext/frontend/skills/ui-ux-pro-max/data/catalog-summary.json
+  s_34886dd96a3cf1::t_750496171f8cc8 1-78
+ext/frontend/skills/ui-ux-pro-max/data/charts.csv
+  s_34886dd96a3cf1::t_4bf8e3fabf7361 1-26
+ext/frontend/skills/ui-ux-pro-max/data/colors.csv
+  s_34886dd96a3cf1::t_7dd41506ae6c95 1-193
+ext/frontend/skills/ui-ux-pro-max/data/data-provenance.json
+  s_34886dd96a3cf1::t_e3ce4762e307c5 1-1348
+ext/frontend/skills/ui-ux-pro-max/data/google-font-licenses.json
+  s_34886dd96a3cf1::t_c319c453541da8 1-20185
+ext/frontend/skills/ui-ux-pro-max/data/google-fonts.csv
+  s_34886dd96a3cf1::t_897896e68209c2 1-1935
+ext/frontend/skills/ui-ux-pro-max/data/icons.csv
+  s_34886dd96a3cf1::t_12cc21a0225272 1-106
+ext/frontend/skills/ui-ux-pro-max/data/landing.csv
+  s_34886dd96a3cf1::t_d58d5a7df6b1c6 1-35
+ext/frontend/skills/ui-ux-pro-max/data/motion.csv
+  s_34886dd96a3cf1::t_065fd9aa72c465 1-18
+ext/frontend/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json
+  s_34886dd96a3cf1::t_c5dae42b4b2705 1-32582
+ext/frontend/skills/ui-ux-pro-max/data/products.csv
+  s_34886dd96a3cf1::t_9587b921e4fdad 1-193
+ext/frontend/skills/ui-ux-pro-max/data/react-performance.csv
+  s_34886dd96a3cf1::t_076aa2a8b3344c 1-45
+ext/frontend/skills/ui-ux-pro-max/data/stacks/angular.csv
+  s_34886dd96a3cf1::t_5c32b14d8e6b76 1-51
+ext/frontend/skills/ui-ux-pro-max/data/stacks/astro.csv
+  s_34886dd96a3cf1::t_f8d2a95bf22c2b 1-54
+ext/frontend/skills/ui-ux-pro-max/data/stacks/avalonia.csv
+  s_34886dd96a3cf1::t_24d32f5a565fb5 1-57
+ext/frontend/skills/ui-ux-pro-max/data/stacks/flutter.csv
+  s_34886dd96a3cf1::t_f7e42d7b29193c 1-53
+ext/frontend/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv
+  s_34886dd96a3cf1::t_b73458d9940c93 1-60
+ext/frontend/skills/ui-ux-pro-max/data/stacks/javafx.csv
+  s_34886dd96a3cf1::t_099ed6b39742b1 1-76
+ext/frontend/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv
+  s_34886dd96a3cf1::t_296674b8e5e4d2 1-53
+ext/frontend/skills/ui-ux-pro-max/data/stacks/laravel.csv
+  s_34886dd96a3cf1::t_5a219bc2357813 1-51
+ext/frontend/skills/ui-ux-pro-max/data/stacks/nextjs.csv
+  s_34886dd96a3cf1::t_a167f140fa0748 1-62
+ext/frontend/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv
+  s_34886dd96a3cf1::t_cfa7698fad8017 1-77
+ext/frontend/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv
+  s_34886dd96a3cf1::t_e1051a0d32672f 1-68
+ext/frontend/skills/ui-ux-pro-max/data/stacks/react-native.csv
+  s_34886dd96a3cf1::t_793ac71c404be2 1-52
+ext/frontend/skills/ui-ux-pro-max/data/stacks/react.csv
+  s_34886dd96a3cf1::t_1d8459448d8cd6 1-67
+ext/frontend/skills/ui-ux-pro-max/data/stacks/shadcn.csv
+  s_34886dd96a3cf1::t_a9266d7eb81b0b 1-69
+ext/frontend/skills/ui-ux-pro-max/data/stacks/svelte.csv
+  s_34886dd96a3cf1::t_7d79e79ac51863 1-56
+ext/frontend/skills/ui-ux-pro-max/data/stacks/swiftui.csv
+  s_34886dd96a3cf1::t_8311d92fb7a456 1-51
+ext/frontend/skills/ui-ux-pro-max/data/stacks/threejs.csv
+  s_34886dd96a3cf1::t_e490f28fa3736e 1-54
+ext/frontend/skills/ui-ux-pro-max/data/stacks/uno.csv
+  s_34886dd96a3cf1::t_1e55f4686b62e6 1-60
+ext/frontend/skills/ui-ux-pro-max/data/stacks/uwp.csv
+  s_34886dd96a3cf1::t_5ddd9bdaa40e9e 1-56
+ext/frontend/skills/ui-ux-pro-max/data/stacks/vue.csv
+  s_34886dd96a3cf1::t_4f63e5a188e104 1-50
+ext/frontend/skills/ui-ux-pro-max/data/stacks/winui.csv
+  s_34886dd96a3cf1::t_d24976f79d496e 1-60
+ext/frontend/skills/ui-ux-pro-max/data/stacks/wpf.csv
+  s_34886dd96a3cf1::t_8f99ba841ab278 1-57
+ext/frontend/skills/ui-ux-pro-max/data/styles.csv
+  s_34886dd96a3cf1::t_67a7385ea7ee2f 1-89
+ext/frontend/skills/ui-ux-pro-max/data/typography.csv
+  s_34886dd96a3cf1::t_39c47d1ea1c7e4 1-75
+ext/frontend/skills/ui-ux-pro-max/data/ui-reasoning.csv
+  s_34886dd96a3cf1::t_fa7564b7ca9af7 1-193
+ext/frontend/skills/ui-ux-pro-max/data/ux-guidelines.csv
+  s_34886dd96a3cf1::t_c2527ae7637c3a 1-120
+ext/frontend/skills/ui-ux-pro-max/references/pro-rules.md
+  s_34886dd96a3cf1::t_59bf72a8eaeb4a 1-117
+ext/frontend/skills/ui-ux-pro-max/references/quick-reference.md
+  s_34886dd96a3cf1::t_b8d85b0e2cfae7 1-256
+ext/frontend/skills/ui-ux-pro-max/scripts/core.py
+  s_34886dd96a3cf1::t_2faf7fb7eb342c 1-993
+ext/frontend/skills/ui-ux-pro-max/scripts/design_system.py
+  s_34886dd96a3cf1::t_89fb900f230fdc 1-1668
+ext/frontend/skills/ui-ux-pro-max/scripts/reasoning_contract.py
+  s_34886dd96a3cf1::t_455f940f30a605 1-123
+ext/frontend/skills/ui-ux-pro-max/scripts/search.py
+  s_34886dd96a3cf1::t_ad56c1a7bf239a 1-177
+ext/frontend/skills/ui-ux-pro-max/scripts/validate_data.py
+  s_34886dd96a3cf1::t_0120938435bebd 1-1095
+skills/explain-visually/SKILL.md
+  s_34886dd96a3cf1::t_083abee09f9030 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5222d7ac152ec001361926cfadcc6ab822beca2e",
+  "prompts": {},
+  "sessions": {
+    "s_34886dd96a3cf1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a14073-935e-7497-b065-fa8bf4f08648",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    }
+  }
+}
