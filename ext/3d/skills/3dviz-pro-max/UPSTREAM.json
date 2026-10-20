@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/viettranx/3dviz-pro-max",
+  "version": "0.1.0",
+  "commit": "d077e0e68915c25be8e71d74684d3144fd1c2aca",
+  "source": "skills/3dviz-pro-max",
+  "license": "MIT",
+  "licenseFile": "LICENSE (copied from the upstream repository root)",
+  "localChanges": false
+}

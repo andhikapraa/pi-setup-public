@@ -59,7 +59,7 @@ only skills or extensions changed). Release notes: [Releases](https://github.com
 **Skills** (`skills/`): `review`, `qa`, `smart-explore`, `learn-codebase`, `make-plan`,
 `prototype`, `file-pr`, `babysit-pr`, `web-research`, `browser-automation`, `writing-for-agents`,
 `domain-modeling`, `no-ai-slop`, the planning set (`wayfinder`, `program`, `do`, `project-init`,
-`teach`), and `html-communication` / `postplan-read` for shareable [Postplan](https://www.npmjs.com/package/postplan) HTML
+`teach`), `explain-visually` for one-concept-per-step walkthroughs, and `html-communication` / `postplan-read` for shareable [Postplan](https://www.npmjs.com/package/postplan) HTML
 (anonymous uploads through `npx postplan`, no account needed).
 
 Most skills need nothing beyond Pi and the core packages. These need an outside tool or key,
@@ -93,7 +93,8 @@ Each `ext/<name>/` can hold skills, extensions, and a pinned `packages.txt`.
 | `hindsight` | [Hindsight](https://github.com/andhikapraa/pi-hindsight) long-term memory across sessions | A Hindsight server |
 | `omp-ui` | [oh-my-pi](https://github.com/can1357/oh-my-pi) style UI: powerline input bar with context gauge, a usage row under each reply (time, tokens, cache, tokens/s), and a `/skill:name` menu anywhere in the prompt. Replaces Pi's default input box | |
 | `context-mode` | [context-mode](https://github.com/mksglu/context-mode): `ctx_*` tools that run commands and fetches in a sandbox and return only a summary, a searchable index of large outputs, and a guard that keeps raw `curl`/HTTP output out of the conversation. Adds a short routing note to each turn and keeps a local database in `~/.pi/context-mode`. Elastic License 2.0 | |
-| `frontend` | `impeccable`, Vercel React skills, `web-perf`, and impeccable's post-edit UI check | |
+| `frontend` | `impeccable`, `ui-ux-pro-max` (searchable palettes, fonts, styles, and stack rules), Vercel React skills, `web-perf`, and impeccable's post-edit UI check | Python 3 for `ui-ux-pro-max` |
+| `3d` | `3dviz-pro-max`: 3D scenes, explainers, and interactive models with Three.js and optional Blender | Python 3; Blender and Playwright optional |
 | `cloudflare` | `wrangler` | |
 | `google` | `gcloud`, Google developer docs lookup, Google skill finder | |
 | `mobile` | `android-cli`, `android-rooted-avd`, `ios-device-qa` | Android SDK / Xcode |

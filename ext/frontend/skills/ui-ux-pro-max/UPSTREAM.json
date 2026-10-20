@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "version": "2.15.0",
+  "commit": "7246805992a42b7bba37d4cac83b01416f0c6c44",
+  "source": ".claude/skills/ui-ux-pro-max",
+  "license": "MIT",
+  "licenseFile": "LICENSE (copied from the upstream repository root)",
+  "localChanges": "Dropped scripts/tests/. SKILL.md: description narrowed to a reference-data companion of impeccable; Claude plugin script paths (${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max) replaced with <skill-dir>; python fallback note shortened. Sibling skills from the upstream bundle (design, brand, slides, etc.) are not vendored."
+}
