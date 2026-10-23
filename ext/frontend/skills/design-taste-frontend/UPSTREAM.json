@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/Leonxlnx/taste-skill",
+  "version": "2.1.4",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "vendoredFrom": "commit 6010f91a9935f1c167dfc500fb1a475681892e6b, skills/taste-skill",
+  "localChanges": "None to the skill files. LICENSE copied from the repository root."
+}

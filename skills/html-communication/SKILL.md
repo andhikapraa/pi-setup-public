@@ -1,6 +1,7 @@
 ---
 name: html-communication
 description: Package plans, specifications, findings, reports, comparisons, or completed mock sets as safe self-contained Postplan HTML. Use when the user explicitly requests HTML, Postplan, or a shareable artifact, or when another workflow hands off a deliverable for publication. Does not modify shipped product HTML or choose UI direction.
+compatibility: Needs Node.js (npx) and network access to upload with the postplan CLI.
 ---
 
 # HTML Communication
@@ -13,10 +14,11 @@ This skill owns the HTML container, redaction, artifact path, markup validation,
 
 ## Artifact contract
 
-Create one self-contained HTML file no larger than 524,288 bytes. Use a stable absolute path across revisions:
+Create one self-contained HTML file no larger than 524,288 bytes. Use a stable absolute path outside the repository across revisions:
 
 ```text
-~/.pi/agent/artifacts/postplan/<stable-topic-slug>.html
+~/.pi/agent/artifacts/postplan/<stable-topic-slug>.html    # in Pi
+~/postplan/<stable-topic-slug>.html                        # in other agents
 ```
 
 Resolve `~` before upload. Reuse the same file for revisions unless a separate draft is explicitly requested. Never include the local absolute path in the HTML.

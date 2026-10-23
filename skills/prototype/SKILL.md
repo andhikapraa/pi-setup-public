@@ -12,7 +12,7 @@ A prototype is throwaway evidence for one decision. It makes a tradeoff concrete
 - **Logic or state:** Is this state machine, business rule, ordering, or interaction model right?
 - **UI:** What should this page, component, workflow, or state look and feel like?
 
-If the request clearly selects a branch, state that assumption. Ask one `ask_question` only when the branch changes what the user will evaluate. In non-interactive mode, ask in plain text and wait for the answer.
+If the request clearly selects a branch, state that assumption. Ask one question only when the branch changes what the user will evaluate: through the client's structured question tool when it has one (`ask_question` in Pi, `AskUserQuestion` in Claude Code), otherwise in plain text, and wait for the answer.
 
 ## Shared constraints
 
@@ -40,7 +40,7 @@ Keep the logic separable from the page shell. Prefer a pure reducer, explicit st
 
 ## UI prototype
 
-When the `impeccable` skill is installed (the `frontend` ext), read it from its Pi skill catalog location first; it owns design direction, actual variants, relevant states, and local visual verification. Without it, own those yourself. After that work, read `../html-communication/SKILL.md` and hand off the completed comparison artifact without restyling it.
+When the `impeccable` skill is installed (in this setup, the `frontend` ext; elsewhere, `npx skills add pbakaus/impeccable`), read it from the location the client lists for installed skills first; it owns design direction, actual variants, relevant states, and local visual verification. Without it, own those yourself. After that work, read `../html-communication/SKILL.md` and hand off the completed comparison artifact without restyling it.
 
 Prefer an existing route or page as the host. Use a new clearly marked prototype route only when there is no sensible host. Render normally three structurally different variants, switchable through a shareable `?variant=` parameter. Keep existing data fetching, authentication, and surrounding application context when using an existing route.
 

@@ -17,7 +17,7 @@ Create a shared language that makes product discussion, code, tests, plans, and 
 
 Reference these artifacts instead of repeating their content. A decision may point to an ADR; the map and project record should keep only the short consequence or pointer they need.
 
-Do not use `.omp/` or `.pi/` for repository domain state. Those are harness/runtime configuration directories, not shared project contracts.
+Do not use `.pi/`, `.omp/`, `.claude/`, `.codex/`, `.cursor/`, or other agent configuration directories for repository domain state. Those are harness/runtime configuration directories, not shared project contracts.
 
 ## Layout
 
@@ -56,7 +56,7 @@ Use concrete edge cases to expose weak boundaries:
 - Does archival remove visibility, mutability, or both?
 - Which identity survives a merge or migration?
 
-Ask only questions whose prerequisites are settled. Facts come from current source and tools; human choices come from the user. Use `ask_question` in interactive Pi TUI sessions, and one structured plain-text question in non-interactive sessions.
+Ask only questions whose prerequisites are settled. Facts come from current source and tools; human choices come from the user. Ask one question at a time through the client's structured question tool when it has one (`ask_question` in Pi, `AskUserQuestion` in Claude Code); otherwise ask one structured plain-text question and wait.
 
 ### Cross-check current behavior
 

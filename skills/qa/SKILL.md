@@ -1,7 +1,9 @@
 ---
 name: qa
 description: "Systematically test a web application as a real user with health scores, screenshots, reproducible findings, and acceptance-linked evidence. Use for QA, testing, checking what is broken, bug reports, confirming a feature, or test-and-fix work. Defaults to immutable report-only mode; source fixes require an explicit request to fix."
-version: 2.0.0
+compatibility: Needs a browser automation CLI (agent-browser, see the browser-automation skill) and a running web app.
+metadata:
+  version: "2.0.0"
 ---
 
 # QA: Test, Report, Optional Fix
@@ -76,7 +78,7 @@ Tiers control exploration depth. They never change report-only into fix mode. Th
 
 Use the `browser-automation` skill as the browser execution contract. It routes normal navigation, interaction, authentication, accessibility snapshots, console/network inspection, uploads, downloads, and screenshots through `agent-browser`. Keep one persistent named session and re-observe after navigation or rerender before acting on elements.
 
-Escalate to `chrome-use` only when CAPTCHA or anti-bot protection blocks `agent-browser`, or when the scenario requires the user's existing Chrome cookies or session. Read `../browser-automation/SKILL.md` before that handoff. For visual details that accessibility output cannot establish, read the screenshot at its plain absolute filesystem path with Pi `read` and inspect the returned image directly.
+Escalate to `chrome-use` only when CAPTCHA or anti-bot protection blocks `agent-browser`, or when the scenario requires the user's existing Chrome cookies or session. Read `../browser-automation/SKILL.md` before that handoff. For visual details that accessibility output cannot establish, read the screenshot at its plain absolute filesystem path with the agent's file-read tool and inspect the returned image directly.
 
 If the app is not running, identify the existing project start command and launch it through a bounded subprocess controller that records its PID, checks readiness, and terminates only its owned process in a finally block. In report-only mode, do not install dependencies, change configuration, or create setup files; report a startup blocker when the existing command cannot run.
 

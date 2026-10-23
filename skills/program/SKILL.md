@@ -1,7 +1,6 @@
 ---
 name: program
 description: "Turn decision-complete multi-session work into one approved durable program of dependent, demoable vertical slices. Use when product and technical choices are settled but delivery needs persistent state, verification seams, blocker edges, amendments, and execution across contexts or implementers."
-disable-model-invocation: true
 ---
 
 # Program
@@ -35,7 +34,7 @@ An optional:
 .scratch/<slug>/spec.md
 ```
 
-is justified only when multiple sessions or implementers need one durable narrative. Do not use `.omp/` or `.pi/` for repository program state. `local://` is session-scoped and never canonical.
+is justified only when multiple sessions or implementers need one durable narrative. Do not use agent configuration directories such as `.pi/`, `.omp/`, `.claude/`, `.codex/`, or `.cursor/` for repository program state. `local://` is session-scoped and never canonical.
 
 ## Verification seam
 
@@ -152,7 +151,7 @@ Validate before approval and execution:
 
 ## Approval
 
-Use `ask_question` for one approval gate in interactive TUI sessions. Offer one to three meaningful options, with approval first. In non-interactive mode, present the complete program and ask for explicit plain-text approval; do not assume approval.
+Ask for approval once, as one question with one to three meaningful options and approval first. Use the client's structured question tool when it has one (`ask_question` in Pi, `AskUserQuestion` in Claude Code). Without one, or in a non-interactive session, present the complete program and ask for explicit plain-text approval; do not assume approval.
 
 Approval authorizes execution of approved tickets through `do`. It does not authorize commits, pushes, PRs, releases, deployment, external tracker mutation beyond the explicitly approved store, or later product changes.
 

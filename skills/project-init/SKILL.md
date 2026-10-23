@@ -1,7 +1,6 @@
 ---
 name: project-init
 description: "Explicitly initialize or refresh a repository's shared engineering context, tracker contract, domain-doc layout, and optional durable project record. Use only when the user asks to bootstrap, adopt, initialize, or define a major rewrite. Do not invoke automatically for ordinary features, fixes, or exploration."
-disable-model-invocation: true
 ---
 
 # Project Init
@@ -32,7 +31,7 @@ docs/agents/project.md           # optional durable project record
 docs/agents/triage-labels.md     # only when a triage consumer exists
 ```
 
-Do not write project-init output to `.omp/` or `.pi/`. Those directories are harness/runtime configuration, not shared repository contracts.
+Do not write project-init output to `.pi/`, `.omp/`, `.claude/`, `.codex/`, `.cursor/`, or other agent configuration directories. Those directories are harness/runtime configuration, not shared repository contracts.
 
 `AGENTS.md` is the canonical shared contract. Preserve `CLAUDE.md` and other harness files. Add a bridge only with explicit approval and only when it does not duplicate shared rules.
 

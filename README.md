@@ -41,6 +41,34 @@ cd ~/.pi/setup && git fetch --tags && git checkout <new-tag> && ./setup.sh
 Following `main`: `cd ~/.pi/setup && git pull && ./setup.sh` (or `pi update --extensions` when
 only skills or extensions changed). Release notes: [Releases](https://github.com/andhikapraa/pi-setup-public/releases).
 
+## Use with other coding agents
+
+The core skills in `skills/` follow the [Agent Skills](https://agentskills.io) format, so Claude
+Code, Codex, Cursor, Antigravity, OpenCode, Gemini CLI, GitHub Copilot, and other Agent Skills
+clients can use them without Pi. Install them with the [skills](https://github.com/vercel-labs/skills)
+CLI (Node.js required), from your project folder:
+
+```bash
+npx skills add andhikapraa/pi-setup-public                          # pick skills and agents interactively
+npx skills add andhikapraa/pi-setup-public -a claude-code            # all core skills for Claude Code
+npx skills add andhikapraa/pi-setup-public -a codex -a cursor        # several agents at once
+npx skills add andhikapraa/pi-setup-public --skill review --skill qa # only some skills
+npx skills add andhikapraa/pi-setup-public --list                    # see what's available
+```
+
+Add `-g` to install for your user instead of the project. Or copy the folders by hand: each
+`skills/<name>/` directory goes into your agent's skills folder, for example `.claude/skills/`
+(Claude Code) or `.agents/skills/` (Codex, Cursor, OpenCode, Antigravity, and most others).
+
+Skills that mention a tool you don't have fall back to what your agent offers: a question tool or
+a plain question, its own subagents or inline work, its web search instead of Exa. Skills that
+need an outside tool say so in their `compatibility` field and in the table under Core below.
+`do` uses subagents only when your agent has them; the `scout`, `worker`, and `reviewer`
+definitions in `agents/` are for Pi.
+
+The extensions and the skills under `ext/` are written for Pi and are not installed this way.
+For `impeccable`, use its own installer outside Pi: `npx skills add pbakaus/impeccable`.
+
 ## Core
 
 **Extensions** (`extensions/`):
@@ -93,7 +121,7 @@ Each `ext/<name>/` can hold skills, extensions, and a pinned `packages.txt`.
 | `hindsight` | [Hindsight](https://github.com/andhikapraa/pi-hindsight) long-term memory across sessions | A Hindsight server |
 | `omp-ui` | [oh-my-pi](https://github.com/can1357/oh-my-pi) style UI: powerline input bar with context gauge, a usage row under each reply (time, tokens, cache, tokens/s), and a `/skill:name` menu anywhere in the prompt. Replaces Pi's default input box | |
 | `context-mode` | [context-mode](https://github.com/mksglu/context-mode): `ctx_*` tools that run commands and fetches in a sandbox and return only a summary, a searchable index of large outputs, and a guard that keeps raw `curl`/HTTP output out of the conversation. Adds a short routing note to each turn and keeps a local database in `~/.pi/context-mode`. Elastic License 2.0 | |
-| `frontend` | `impeccable`, `ui-ux-pro-max` (searchable palettes, fonts, styles, and stack rules), Vercel React skills, `web-perf`, and impeccable's post-edit UI check | Python 3 for `ui-ux-pro-max` |
+| `frontend` | `impeccable`, `design-taste-frontend` (art direction for landing pages and app screens), `ui-ux-pro-max` (searchable palettes, fonts, styles, and stack rules), Vercel React skills, `web-perf`, and impeccable's post-edit UI check | Python 3 for `ui-ux-pro-max` |
 | `3d` | `3dviz-pro-max`: 3D scenes, explainers, and interactive models with Three.js and optional Blender | Python 3; Blender and Playwright optional |
 | `cloudflare` | `wrangler` | |
 | `google` | `gcloud`, Google developer docs lookup, Google skill finder | |

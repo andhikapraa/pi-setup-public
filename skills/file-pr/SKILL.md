@@ -1,7 +1,7 @@
 ---
 name: file-pr
 description: "File a real GitHub pull request after checking for an existing branch PR, reviewing the local diff against the base, learning repository title conventions, and drafting a concise problem-first title and description. Use only when the user explicitly asks to file, open, or create a PR. Do not trigger for questions, generic review, commits, or pushes without a PR request."
-disable-model-invocation: true
+compatibility: Needs git and the GitHub CLI (gh), signed in.
 ---
 
 # File PR
@@ -43,7 +43,7 @@ Use the repository PR template when present. Keep the body proportionate to the 
 
 Add migration, rollout, rollback, screenshot, or risk sections only when they carry real information. Do not add empty sections.
 
-Use a short Pi disclosure only if the repository or user expects one; never include secrets or misleading model/version claims.
+Use a short disclosure naming the coding agent only if the repository or user expects one; never include secrets or misleading model/version claims.
 
 ## Create the PR
 

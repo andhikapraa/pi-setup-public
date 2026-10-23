@@ -1,7 +1,8 @@
 ---
 name: review
 description: "Perform a read-only pre-landing review of a branch, working-tree diff, or pull request across three explicit axes: specification fidelity, repository standards, and correctness or operational risk. Uses confidence-scored current-source evidence and reports without changing code or external review state."
-version: 2.0.0
+metadata:
+  version: "2.0.0"
 ---
 
 # Pre-Landing Review
@@ -19,7 +20,7 @@ Accept:
 - a pull request reference available through `read`;
 - a supplied diff or patch.
 
-Use bounded repository commands and available Pi tools to establish branch, merge base, changed files, commit messages, and the full diff. Do not fetch, reset, stash, checkout, clean, or mutate repository state.
+Use bounded repository commands and the agent's available tools to establish branch, merge base, changed files, commit messages, and the full diff. Do not fetch, reset, stash, checkout, clean, or mutate repository state.
 
 If no base is supplied, prefer the configured remote default branch, then an existing local `main` or `master`. State the selected base. Include committed, staged, unstaged, and relevant untracked changes in the requested scope. If no meaningful diff exists, report that and stop.
 
@@ -54,15 +55,15 @@ Read the full diff before the first finding. For a large diff, process file by f
 
 Map changed public symbols with available LSP definitions, references, implementations, and call hierarchy. Use the available search and directory tools for dynamic registration, routes, schemas, migrations, configuration, enum siblings, templates, tests, and unsupported languages. Read complete relevant constructs.
 
-For a large, unfamiliar, or architecturally distributed diff, use `repository_context` only when the diff and direct LSP results do not reveal ownership or related modules. Treat indexed excerpts as candidate discovery and verify every claim against current source.
+For a large, unfamiliar, or architecturally distributed diff, use a repository index or code-search tool (for example `repository_context`) only when the diff and direct LSP results do not reveal ownership or related modules. Treat indexed excerpts as candidate discovery and verify every claim against current source.
 
-For TypeScript or JavaScript changes, use the installed `fallow_run` tool when it can provide evidence about changed-code risk, dead code, duplication, architecture boundaries, or coverage gaps. Prefer a bounded audit:
+For TypeScript or JavaScript changes, use Fallow when it is installed and can provide evidence about changed-code risk, dead code, duplication, architecture boundaries, or coverage gaps: the `fallow_run` tool in Pi, otherwise the `fallow` CLI or its MCP server. Prefer a bounded audit:
 
 ```json
 {"command":"audit","args":["--base","<base-ref>","--gate","new-only"],"detail":"findings"}
 ```
 
-Use the narrower command matching the question, such as `dead-code`, `dupes`, `health`, `trace`, `guard`, or `security`. Treat Fallow output as evidence to verify against current source, not as an automatic finding or fix authorization. Do not run Fallow fixes or watch mode during a read-only review. If the tool is unavailable, record that under Unverified Areas rather than substituting an unsupported command.
+The CLI equivalent is `fallow audit --base <base-ref> --gate new-only`. Use the narrower command matching the question, such as `dead-code`, `dupes`, `health`, `trace`, `guard`, or `security`. Treat Fallow output as evidence to verify against current source, not as an automatic finding or fix authorization. Do not run Fallow fixes or watch mode during a read-only review. If the tool is unavailable, record that under Unverified Areas rather than substituting an unsupported command.
 
 Read outside the diff when necessary to verify:
 

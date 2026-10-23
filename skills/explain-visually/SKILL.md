@@ -47,10 +47,13 @@ Rules:
 - Prefer a familiar analogy for jargon-heavy domains.
 - Mobile: stack columns under 600px.
 
-In T3 (when `html_preview` and `html_render` exist), preview at 728px and 390px, check that no
-step overflows or truncates, then render it. Elsewhere, write the file locally and give the path.
+Check the page at 728px and 390px wide and confirm no step overflows or truncates. Use the
+client's HTML preview tool when it has one (in T3 Code, `html_preview`, then `html_render` to show
+it); otherwise open the file with a browser automation tool when one is installed. Then give the
+local file path. If no preview or browser tool exists, say the widths were not checked.
 
-Done when the page renders without console errors at both widths and every step fits its stage.
+Done when the page renders without console errors at both widths and every step fits its stage,
+or the report says which check could not run.
 
 ## 3. Reply
 

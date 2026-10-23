@@ -1,7 +1,6 @@
 ---
 name: wayfinder
 description: "Map and resolve specification-blocking decisions for a large multi-session effort whose route is still obscured by fog. Use only while the destination cannot become a decision-complete plan or program. Produces decisions and evidence, not production implementation."
-disable-model-invocation: true
 ---
 
 # Wayfinder
@@ -33,7 +32,7 @@ Use the repository's configured tracker only when the user explicitly authorizes
 .scratch/<slug>/decisions/<NN>-<decision-slug>.md
 ```
 
-Do not use `.omp/` or `.pi/` for repository state. Local files are canonical when no tracker is authorized. Postplan URLs and session artifacts are evidence pointers, not canonical state.
+Do not use agent configuration directories such as `.pi/`, `.omp/`, `.claude/`, `.codex/`, or `.cursor/` for repository state. Local files are canonical when no tracker is authorized. Postplan URLs and session artifacts are evidence pointers, not canonical state.
 
 ### Map
 
@@ -98,11 +97,11 @@ Every blocker must exist, no decision may block itself, and the graph must be ac
 ## Ticket types
 
 - **research:** Fact-finding through repository tools, `web-research`, Context7, Firecrawl, or primary sources. It does not require a human interview.
-- **grilling:** One human choice that cannot be inferred. Use `ask_question` in interactive TUI sessions. In non-interactive mode, ask one structured plain-text question and wait for the user's reply. Never answer for the user.
+- **grilling:** One human choice that cannot be inferred. Ask it as described in the interaction contract below. Never answer for the user.
 - **prototype:** A cheap runnable or visible artifact needed to make a behavior choice concrete. Invoke `../prototype/SKILL.md` and record the resulting evidence.
 - **task:** Prerequisite work that makes a decision answerable, such as obtaining access or measuring an option. It must not deliver the destination implementation. A task ticket is not a task-subagent request.
 
-Do not install a task-subagent extension for ordinary Wayfinder work. Use direct Pi tools for bounded prerequisites. Parallelize only independent research when a real bounded mechanism is available; researchers must write evidence to their decision record and must not mutate the map directly.
+Do not install a task-subagent extension for ordinary Wayfinder work. Use the agent's direct tools for bounded prerequisites. Parallelize only independent research when a real bounded mechanism is available; researchers must write evidence to their decision record and must not mutate the map directly.
 
 ## Fog of war
 
@@ -120,7 +119,7 @@ Charting is one focused session and resolves no human decision.
 
 1. Name the destination.
 2. Confirm that real fog exists. If the route is already specifiable, stop and route to `program` or normal planning.
-3. Ask only currently unblocked human choices. Use `ask_question` with one to three meaningful options and put the recommendation first. Do not ask questions whose prerequisites remain open. Facts are tool work.
+3. Ask only currently unblocked human choices, one at a time, with one to three meaningful options and the recommendation first. Do not ask questions whose prerequisites remain open. Facts are tool work.
 4. Draft the map with known decisions, precise open tickets, future fog, and exclusions.
 5. Persist local state only as part of this explicitly invoked workflow.
 6. Before remote tracker mutation, present the map, ticket names, types, and blocker graph and obtain explicit authorization.
@@ -137,7 +136,7 @@ Resolve one decision ticket per focused session. Independent research is the onl
 4. Load only related decisions and evidence.
 5. Resolve by type:
    - research: use current repository and web/documentation tools;
-   - grilling: call `ask_question` in TUI, or ask structured plain text otherwise;
+   - grilling: ask the question as described in the interaction contract;
    - prototype: invoke `../prototype/SKILL.md`;
    - task: perform only the prerequisite action and record its result.
 6. Record the answer, rationale, and evidence. Set `resolution`, mark resolved, and clear the claim.
@@ -147,7 +146,7 @@ Resolve one decision ticket per focused session. Independent research is the onl
 
 ## Interaction contract
 
-`ask_question` is available only in interactive Pi TUI sessions. It accepts one question and one to three options, with a custom-answer path. In `pi -p`, RPC, or another non-interactive mode, it cannot open UI; ask one plain-text question instead and wait for the user's response. Never silently choose a material human decision because the UI is unavailable.
+Ask each human choice as one question with one to three options and a custom-answer path. Use the client's structured question tool when it has one (`ask_question` in Pi, `AskUserQuestion` in Claude Code). When there is no such tool, or it reports that no UI is available (for example in a headless or print mode), ask one plain-text question and wait for the user's response. Never silently choose a material human decision because the UI is unavailable.
 
 ## Completion
 

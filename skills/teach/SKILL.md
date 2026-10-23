@@ -1,8 +1,8 @@
 ---
 name: teach
 description: Teach the user a concept or skill across multiple sessions using a durable learning workspace, primary sources, short lessons, retrieval practice, and learning records. Use only when the user explicitly invokes teach or asks to establish a stateful learning program, not for ordinary questions or one-off explanations.
-disable-model-invocation: true
-version: 1.0.0
+metadata:
+  version: "1.0.0"
 ---
 
 # Teach
@@ -11,10 +11,11 @@ Build durable understanding around the user's real mission. Teaching owns pedago
 
 ## Workspace
 
-Default to a Pi-owned workspace:
+Default to a per-user workspace outside any repository:
 
 ```text
-~/.pi/learning/<topic-slug>/
+~/.pi/learning/<topic-slug>/    # in Pi
+~/learning/<topic-slug>/        # in other agents, unless the user names another place
 ```
 
 Use a repository-local learning directory only when the user explicitly wants project-specific training and approves the location. Never seed teaching files into whichever product repository happens to be open.
@@ -42,7 +43,7 @@ Create files and directories lazily. Do not prebuild an asset library; extract a
 - `reference/*.html`: compressed quick-reference material worth revisiting.
 - `NOTES.md`: teaching preferences and temporary planning notes.
 
-The installed Hindsight memory integration may retain high-level teaching preferences, mission changes, and durable milestones. Do not duplicate lessons, reference sheets, resource catalogs, or learning records into memory.
+A long-term memory integration, when installed (for example Hindsight), may retain high-level teaching preferences, mission changes, and durable milestones. Do not duplicate lessons, reference sheets, resource catalogs, or learning records into memory.
 
 ## Establish or resume the mission
 
@@ -81,7 +82,7 @@ Mission changes require user confirmation and a learning record explaining why t
 
 ## Ground knowledge in sources
 
-Read the installed `web-research` skill using the filesystem location supplied in Pi's skill catalog before load-bearing research. Prefer official documentation, specifications, source code, original papers, first-party courses, and respected practitioners with direct expertise.
+When the `web-research` skill is installed, read it from the location the client lists for installed skills before load-bearing research. Prefer official documentation, specifications, source code, original papers, first-party courses, and respected practitioners with direct expertise.
 
 Record sources in `RESOURCES.md` with:
 
@@ -126,7 +127,7 @@ A lesson is one self-contained HTML file under `lessons/`, numbered monotonicall
 
 Keep the lesson usable without external scripts or network access. Use accessible semantic HTML and restrained styling. Do not open a browser automatically.
 
-When the user explicitly wants a shareable or Postplan lesson, read the installed `html-communication` skill using its Pi catalog filesystem location, create the lesson through that workflow, publish it, and record the URL. Otherwise keep lessons private and local.
+When the user explicitly wants a shareable or Postplan lesson, read the installed `html-communication` skill from the location the client lists for installed skills, create the lesson through that workflow, publish it, and record the URL. Otherwise keep lessons private and local.
 
 ## Reference material
 
@@ -182,4 +183,4 @@ A teaching session is complete when:
 
 ## Provenance
 
-Adapted from Matt Pocock's `teach` workflow with an OMP-owned default workspace, primary-source routing, bounded memory use, and optional rather than mandatory public HTML publication. The upstream MIT license is preserved in `LICENSE`.
+Adapted from Matt Pocock's `teach` workflow with an agent-owned default workspace, primary-source routing, bounded memory use, and optional rather than mandatory public HTML publication. The upstream MIT license is preserved in `LICENSE`.

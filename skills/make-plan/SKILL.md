@@ -1,7 +1,6 @@
 ---
 name: make-plan
 description: "Create a source-verified implementation plan when an external library, SDK, API, CLI, cloud service, or version-specific behavior is load-bearing. Use for documentation facts the repository cannot establish alone; use normal planning when local evidence is sufficient."
-disable-model-invocation: true
 ---
 
 # Make Plan
@@ -22,15 +21,15 @@ Documentation for the wrong version is not evidence. Resolve the installed or ta
 
 ## Research load-bearing facts
 
-Use the existing Pi research routes:
+Use these research routes, skipping any the agent does not have:
 
 - Context7 for libraries, frameworks, SDKs, APIs, CLIs, and version-specific configuration;
-- known official URLs through `read`;
+- known official URLs through a direct fetch or read;
 - Exa via `web-research` for current primary-source discovery and ecosystem constraints;
 - source repositories when official documentation is incomplete;
 - Firecrawl only for deeper corroboration, rendered docs, PDFs, or structured extraction.
 
-Research inline by default. Do not assume a task-subagent runtime for documentation work. If independent research truly benefits from concurrency, use the configured `pi-subagents` runtime only with bounded read-only agents and synthesize in the parent.
+Research inline by default. Do not assume a task-subagent runtime for documentation work. If independent research truly benefits from concurrency and the client has a subagent mechanism (in Pi, `pi-subagents`), use it only with bounded read-only agents and synthesize in the parent.
 
 Retry empty or implausibly narrow documentation results with a different source or query. Never invent a method, parameter, flag, default, or compatibility promise because it would be convenient.
 
@@ -48,7 +47,7 @@ Do not create a repository research note unless the user requests one or a durab
 
 ## Produce the plan
 
-Return a normal Pi implementation plan with ordered phases. Every implementation item includes:
+Return a normal implementation plan with ordered phases. Every implementation item includes:
 
 - **Target:** current repository areas or contracts affected, grounded in live source;
 - **Change:** observable behavior or integration change, using only verified external APIs;
@@ -60,7 +59,7 @@ Prefer an established current repository pattern over an imagined abstraction. K
 
 ## Approval and handoff
 
-For an ordinary bounded plan, present the plan in the parent session and wait for explicit user approval before implementation. In interactive TUI, use `ask_question` only for a material approval or unresolved choice; in non-interactive mode, request explicit plain-text approval.
+For an ordinary bounded plan, present the plan in the parent session and wait for explicit user approval before implementation. Use the client's structured question tool (`ask_question` in Pi, `AskUserQuestion` in Claude Code) only for a material approval or unresolved choice; without one, or in a non-interactive session, request explicit plain-text approval.
 
 After approval:
 

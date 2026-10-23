@@ -1,7 +1,8 @@
 ---
 name: no-ai-slop
 description: Use only when the user explicitly invokes no-ai-slop or explicitly asks to remove, detect, or audit AI-slop patterns in supplied writing. Edit prose while preserving voice, meaning, technical facts, and subject-fact bindings. Do not trigger for code review, documentation generation, UX copy, or generic clarity requests that do not mention AI-like writing.
-version: 1.0.6-omp.3
+metadata:
+  version: "1.0.6-omp.3"
 ---
 
 # No AI slop

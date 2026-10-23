@@ -1,18 +1,6 @@
 ---
 name: ios-device-qa
-description: Run, review, repair, synchronize, or clean a real-device iOS DebugBridge workflow with authenticated evidence and Release-build protection.
-triggers:
-  - ios qa
-  - test the iphone app
-  - test my ios app
-  - find bugs on the device
-  - qa the ios app
-  - review the ios design
-  - fix this ios bug
-  - resync the ios debug bridge
-  - regenerate ios accessors
-  - clean the ios debug bridge
-  - remove debugbridge
+description: Run, review, repair, synchronize, or clean a real-device iOS DebugBridge workflow with authenticated evidence and Release-build protection. Use when asked to QA, test, or find bugs in an iOS app on a real device or iPhone, review its design, fix an iOS bug, resync the iOS debug bridge, regenerate iOS accessors, or clean or remove DebugBridge.
 ---
 
 # Real-device iOS workflow

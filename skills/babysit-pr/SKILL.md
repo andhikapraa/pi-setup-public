@@ -1,7 +1,7 @@
 ---
 name: babysit-pr
 description: "Monitor an existing GitHub pull request until the latest pushed commit has green required checks and resolved AI review-bot feedback. Verify every finding, make only goal-aligned fixes, reply and resolve false positives, track base-branch drift, and report ready status without merging unless explicitly requested. Use only when the user explicitly asks to babysit, monitor, watch, or keep a PR green."
-disable-model-invocation: true
+compatibility: Needs git and the GitHub CLI (gh), signed in.
 ---
 
 # Babysit PR

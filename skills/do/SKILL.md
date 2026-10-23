@@ -1,7 +1,6 @@
 ---
 name: do
-description: "Execute one approved plan or durable program manifest through pointer-first briefs, bounded Pi subagents, parent-owned integration, and acceptance verification. Use only after the work is approved."
-disable-model-invocation: true
+description: "Execute one approved plan or durable program manifest through pointer-first briefs, bounded subagents when the client has them, parent-owned integration, and acceptance verification. Use only after the work is approved."
 ---
 
 # Do Work
@@ -63,13 +62,15 @@ Execute inline when the ticket is small, when targets overlap, when discovery is
 
 ### Subagent execution
 
-Use the configured `pi-subagents` runtime only for a ticket that is independently executable and has a bounded brief. Use the custom roster:
+Use the client's subagent mechanism only for a ticket that is independently executable and has a bounded brief. Without one, execute every ticket inline; the rest of this workflow is unchanged. Give each child one of these roles:
 
 ```text
 scout    read-only reconnaissance
 worker   single approved implementation ticket
 reviewer read-only adversarial verification
 ```
+
+In Pi with this setup, these roles are the `scout`, `worker`, and `reviewer` agents run through `pi-subagents`. In other clients, use their native subagent or task tool and put the role and its limits in the brief.
 
 Activate the subagent tool only when delegation is authorized by the request, the approved program, or this workflow. Do not recursively delegate. Do not use arbitrary project-local agents without explicit trust and scope.
 
@@ -146,7 +147,7 @@ Do not hide failed verification with a fallback, skipped check, or status edit.
 
 ## Runtime boundaries
 
-Use the installed Pi tools and configured `pi-subagents` runtime. Never launch another coding-agent runtime through shell. Do not commit, push, create or update a PR, publish, release, deploy, or send external messages unless the user separately authorizes that action.
+Use the client's installed tools and, when present, its own subagent mechanism. Never launch another coding-agent runtime through shell. Do not commit, push, create or update a PR, publish, release, deploy, or send external messages unless the user separately authorizes that action.
 
 Workers skip project-wide validation. The parent runs focused verification after integration and the final approved verification once at the end. Do not require a clean working tree or discard unrelated user changes.
 

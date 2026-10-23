@@ -5,20 +5,20 @@ description: Build or resume a reliable working model of a codebase using its pe
 
 # Learn Codebase
 
-Build an accurate, reusable map without replaying the whole repository into every session. The native repository-context engine persists a local index across sessions and refreshes only changed files. `learn-codebase` uses that index to select current evidence; it does not inject or reread the entire repository.
+Build an accurate, reusable map without replaying the whole repository into every session. When the agent has a repository index or semantic code-search tool (for example `repository_context`), it persists a local index across sessions and refreshes only changed files; `learn-codebase` uses it to select current evidence and does not inject or reread the entire repository. Without such a tool, every step below still works with exact search, file listing, LSP, and targeted reads.
 
 ## Persistent session model
 
 Repository knowledge has three separate homes:
 
-- The local repository index stores rebuildable file chunks, symbols, content hashes, and import relationships outside the prompt.
-- Mnemopi stores prior task outcomes and a small number of stable, citation-backed project facts.
+- A local repository index, when available, stores rebuildable file chunks, symbols, content hashes, and import relationships outside the prompt.
+- A long-term memory tool, when installed, stores prior task outcomes and a small number of stable, citation-backed project facts.
 - Current `read` and LSP results remain authoritative for implementation decisions.
 
 On a later session in an already indexed repository:
 
-1. Let the native engine refresh changed, added, and deleted files automatically.
-2. Query `repository_context` for the current architectural or task question.
+1. Let the index refresh changed, added, and deleted files.
+2. Query the index for the current architectural or task question.
 3. Verify selected excerpts with `read`, LSP, tests, and configuration.
 4. Expand only when evidence exposes a gap.
 
@@ -30,7 +30,7 @@ Do not repeat the original breadth-first survey merely because the session is ne
 
 Use this unless the user explicitly asks to read every source file in full.
 
-1. Query `repository_context` for repository topology, entry points, runtimes, and boundaries.
+1. Query the repository index, when available, for repository topology, entry points, runtimes, and boundaries; otherwise start from manifests, the root listing, and README.
 2. Verify the highest-information results against manifests and current source.
 3. Fill only unresolved map layers with `glob`, LSP, `grep`, and bounded reads.
 4. Form concrete questions about the architecture.
@@ -53,9 +53,9 @@ In full-read mode:
 
 ### 1. Establish scope
 
-Read `.omp/PROJECT.md` first when it exists. Treat it as confirmed project intent and preservation context, then verify its implementation claims against the current repository. Surface stale or contradictory claims explicitly; do not silently rewrite the record during codebase learning.
+Read the project record first when it exists: `docs/agents/project.md` (written by `project-init`) or a legacy `.omp/PROJECT.md`. Treat it as confirmed project intent and preservation context, then verify its implementation claims against the current repository. Surface stale or contradictory claims explicitly; do not silently rewrite the record during codebase learning.
 
-Query `repository_context` before broad filesystem discovery. Ask for repository topology, entry points, runtimes, boundaries, persistence, integrations, and verification paths. The persistent result is a candidate map, not proof. Verify its important paths with current source.
+When a repository index is available, query it before broad filesystem discovery. Ask for repository topology, entry points, runtimes, boundaries, persistence, integrations, and verification paths. The persistent result is a candidate map, not proof. Verify its important paths with current source.
 
 Use `glob` only for missing layers or when the repository index has no useful result. Identify:
 
@@ -134,9 +134,9 @@ Do not provide a file-by-file diary. Synthesize the working model the next task 
 
 ### 7. Preserve only durable knowledge
 
-The repository index persists source-derived context automatically. Do not retain source chunks or file inventories in Mnemopi.
+Skip this step when the agent has no long-term memory tool. A repository index, when present, persists source-derived context automatically. Do not retain source chunks or file inventories in memory.
 
-At completion, identify facts that will materially improve future decisions: ownership boundaries, cross-file invariants, mandatory synchronization rules, security or persistence boundaries, non-obvious operational paths, and user-confirmed conventions. If at least one fact qualifies, make one bounded `retain` call containing no more than ten items; three to ten is normal, but never pad the set with weak observations.
+At completion, identify facts that will materially improve future decisions: ownership boundaries, cross-file invariants, mandatory synchronization rules, security or persistence boundaries, non-obvious operational paths, and user-confirmed conventions. If at least one fact qualifies, make one bounded memory write (for example a `retain` call) containing no more than ten items; three to ten is normal, but never pad the set with weak observations.
 
 Each retained item must state:
 
@@ -144,7 +144,7 @@ Each retained item must state:
 - why the fact changes future implementation or review decisions;
 - current evidence paths and symbols;
 - the repository and branch scope when the fact is not repository-wide;
-- content hashes when supplied by `repository_context`.
+- content hashes when supplied by the repository index.
 
 Do not retain transient branch state, complete topology inventories, line-number-only observations, generated content, or facts trivially rediscovered from one filename. If no fact clears the stability threshold, skip retention explicitly. On later recall, verify the cited source before relying on or repeating the fact.
 
