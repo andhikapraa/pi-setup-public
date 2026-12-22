@@ -120,7 +120,7 @@ Each `ext/<name>/` can hold skills, extensions, and a pinned `packages.txt`.
 | `axon` | [AxonHub](https://github.com/looplj/axonhub) model provider and `/axon-*` commands | Your own AxonHub server and member key |
 | `hindsight` | [Hindsight](https://github.com/andhikapraa/pi-hindsight) long-term memory across sessions | A Hindsight server |
 | `omp-ui` | [oh-my-pi](https://github.com/can1357/oh-my-pi) style UI: powerline input bar with context gauge, a usage row under each reply (time, tokens, cache, tokens/s), and a `/skill:name` menu anywhere in the prompt. Replaces Pi's default input box | |
-| `context-mode` | [context-mode](https://github.com/mksglu/context-mode): `ctx_*` tools that run commands and fetches in a sandbox and return only a summary, a searchable index of large outputs, and a guard that keeps raw `curl`/HTTP output out of the conversation. Adds a short routing note to each turn and keeps a local database in `~/.pi/context-mode`. Elastic License 2.0 | |
+| `context-mode` | [context-mode](https://github.com/mksglu/context-mode): `ctx_*` tools that run commands and fetches in a sandbox and return only a summary, a searchable index of large outputs, and a guard that keeps raw `curl`/HTTP output out of the conversation. Adds a short routing note to each turn and keeps one local database per project in `~/.context-mode`. Needs Node.js >= 24.15. Elastic License 2.0 | |
 | `frontend` | `impeccable`, `design-taste-frontend` (art direction for landing pages and app screens), `ui-ux-pro-max` (searchable palettes, fonts, styles, and stack rules), Vercel React skills, `web-perf`, and impeccable's post-edit UI check | Python 3 for `ui-ux-pro-max` |
 | `3d` | `3dviz-pro-max`: 3D scenes, explainers, and interactive models with Three.js and optional Blender | Python 3; Blender and Playwright optional |
 | `cloudflare` | `wrangler` | |
@@ -159,6 +159,13 @@ secret-tool store --label "Hindsight" service hindsight
   `keyring-env` exposes it to Pi as `FIRECRAWL_API_KEY`. macOS:
   `security add-generic-password -s firecrawl-api-key -a "$USER" -w`; Linux:
   `secret-tool store --label "Firecrawl" service firecrawl-api-key`.
+- **aihub:** the machine key lives in the keyring item `omp-aihub` (setup prints the command). The
+  admin tools (`aihub_keys`, `aihub_create_key`, `aihub_create_project_key`, usage, health) also
+  need the LiteLLM master key: add `"masterKeyResolver"` to `~/.pi/agent/aihub-config.json`, e.g.
+  `"!security find-generic-password -s litellm-master-key -w"` on macOS or
+  `"!secret-tool lookup service litellm-master-key account <user>"` on Linux. Keep it to the
+  machines you manage keys from. A new key is stored in the Keychain (and copied to the clipboard)
+  on macOS, and in the keyring on Linux; its value is never shown to the model.
 - **dokploy:** create a key in Dokploy under Settings → API Keys, then store your instances as one
   JSON array in the keyring item `dokploy-instances`; `keyring-env` exposes it to Pi as
   `DOKPLOY_INSTANCES`. The first entry is the default; name others with `--instance NAME`. For

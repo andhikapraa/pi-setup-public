@@ -1,10 +1,8 @@
 {
   "repository": "https://github.com/bradautomates/claude-video.git",
-  "tag": "v0.2.0",
-  "commit": "83da59fa78c3eee9e20f515fe75c438bb5166efd",
-  "upstreamSkillTree": "a998b18e29c46ecc7d08c4aad90db1cdd757cc7d",
-  "releaseAsset": "watch.skill",
-  "releaseAssetSha256": "e889b727724f0ff3fef9a72c4561f38065b81f4eb61b36b3d38710d934043c8f",
-  "installedAt": "2026-07-28T16:23:19Z",
-  "adaptation": "OMP-native tools, bounded context, no automatic installs, no API transcription, no plaintext secrets"
+  "tag": "v0.3.2",
+  "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+  "upstreamSkillTree": "971a4557746b7fbdefadc11023a83549ca7b7609",
+  "installedAt": "2026-11-09",
+  "adaptation": "Pi-native tools, bounded context, no automatic installs, no API or local transcription, no Gemini engine, no plaintext secrets. scripts/{config,download,frames,transcribe,runtime}.py are upstream v0.3.2 with config.py stripped of Gemini/Groq/OpenAI key loading and WhisperX settings; watch.py drops the Gemini engine, --engine/--question/--whisper/--no-whisper, and the transcription fallback; gemini.py, whisper.py, local_whisperx.py, setup.py, build-skill.sh, and tests are not vendored."
 }

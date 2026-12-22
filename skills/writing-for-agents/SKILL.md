@@ -25,7 +25,9 @@ A strong pointer front-loads the trigger, names each branch once, states what th
 
 ## Spend the correct load
 
-Keep global and root instructions small. Put conditional procedures and reference material behind skills, nested instructions, or precise pointers. Do not cache facts already available from the environment unless lookup is expensive or the non-obvious usage rule matters.
+Keep global and root instructions small. Put conditional procedures and reference material behind skills, nested instructions, or precise pointers. The environment (`package.json` scripts, config files, directory layout, `--help` output) is a source of truth; a document that restates it is a cache that goes stale. Cache only what is expensive to look up or a non-obvious usage rule.
+
+Every always-loaded line spends context load on the agent; every document reachable only by memory spends cognitive load on the human. A model-invoked skill (one with a description) costs context every turn; a skill fired only by name costs the human remembering it. Choose deliberately.
 
 ## Information hierarchy
 
@@ -39,7 +41,13 @@ Split only at a real invocation or sequence boundary. Keep a concept's definitio
 
 Every step needs a checkable completion criterion. Prefer exhaustive bounds such as every changed caller checked, one owned block preserved, and the original reproduction no longer failing. Replace vague endings such as "understand" or "make robust" with observable checks.
 
-State desired behavior positively. Use prohibitions only for hard safety boundaries and pair them with the safe action.
+State desired behavior positively. A prohibition names the forbidden behavior and makes it more available; use prohibitions only for hard safety boundaries and pair them with the safe action.
+
+## Leading words and pruning
+
+- A **leading word** is a compact concept the model already knows (_tracer bullet_, _fog of war_, _tight loop_) used as a token, not a sentence. It anchors behavior every time it appears and replaces a repeated triad of adjectives. Look for restatements that one leading word can retire.
+- Keep each meaning in one authoritative place. Duplication costs tokens and inflates a rule's apparent priority.
+- Remove **no-ops**: sentences the model already obeys by default. The test is whether the line changes behavior against the default, not whether it reads as useful.
 
 ## File-specific contracts
 

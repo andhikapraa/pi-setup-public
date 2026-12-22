@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/mattpocock/skills",
+  "upstreamSkills": [
+    "skills/productivity/writing-for-agents"
+  ],
+  "derivedAt": "2026-10-03 (Initial portable Pi setup; original commit not recorded)",
+  "reviewedCommit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+  "reviewedAt": "2026-11-09",
+  "mode": "rewritten",
+  "upstreamSync": "Rewritten for Pi; adopted through 4ae2317ddb22: environment as a cache, context versus cognitive load, model- versus user-invoked skills, leading words, negation, no-ops, single source of truth."
+}

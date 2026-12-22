@@ -13,7 +13,7 @@ Treat remembered `gcloud` syntax as stale. Before proposing final flags, generat
 gcloud help <exact leaf command>
 ```
 
-Parent-group help is not sufficient. Never use web search as a substitute for leaf-command syntax. If `gcloud` is unavailable, report the prerequisite instead of guessing. Do not install or update the CLI unless explicitly requested.
+Parent-group help is not sufficient. Never use web search as a substitute for leaf-command syntax. If `gcloud` or a required component is unavailable, report the prerequisite instead of guessing. Do not install or update the CLI or its components (`gcloud components install|update`, system package managers) unless explicitly requested.
 
 ## Planning and execution
 

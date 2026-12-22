@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/mattpocock/skills",
+  "upstreamSkills": [
+    "skills/engineering/implement",
+    "skills/engineering/implement-spec"
+  ],
+  "derivedAt": "2026-10-03 (Initial portable Pi setup; original commit not recorded)",
+  "reviewedCommit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+  "reviewedAt": "2026-11-09",
+  "mode": "rewritten",
+  "upstreamSync": "Rewritten for Pi; ideas adopted through 4ae2317ddb22: subagents start with a fresh context, not a fork."
+}

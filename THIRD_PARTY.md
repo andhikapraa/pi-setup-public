@@ -13,7 +13,7 @@ Everything else in this repository is under the root `LICENSE`.
 | `skills/wayfinder/`, `skills/program/`, `skills/do/`, `skills/project-init/`, `skills/domain-modeling/`, `skills/make-plan/`, `skills/prototype/`, `skills/writing-for-agents/`, `skills/teach/` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
 | `skills/no-ai-slop/` | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) v1.0.6 | MIT |
 | `ext/frontend/skills/impeccable/` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
-| `ext/frontend/skills/design-taste-frontend/` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) v2.1.4 | MIT |
+| `ext/frontend/packages.txt` (`design-taste-frontend`) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) v2.5.1, installed as a pinned git package | MIT |
 | `ext/frontend/skills/ui-ux-pro-max/` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) v2.15.0 | MIT |
 | `ext/3d/skills/3dviz-pro-max/` | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) 0.1.0 | MIT |
 | `ext/frontend/skills/vercel-react-best-practices/`, `ext/frontend/skills/vercel-composition-patterns/` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (declared upstream; no LICENSE file is shipped there) |

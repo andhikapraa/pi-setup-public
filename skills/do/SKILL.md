@@ -70,7 +70,7 @@ worker   single approved implementation ticket
 reviewer read-only adversarial verification
 ```
 
-In Pi with this setup, these roles are the `scout`, `worker`, and `reviewer` agents run through `pi-subagents`. In other clients, use their native subagent or task tool and put the role and its limits in the brief.
+In Pi with this setup, these roles are the `scout`, `worker`, and `reviewer` agents run through `pi-subagents`. In other clients, use their native subagent or task tool and put the role and its limits in the brief. Start each child with a fresh context, not a fork of the parent conversation: the brief, not inherited history, carries what it needs.
 
 Activate the subagent tool only when delegation is authorized by the request, the approved program, or this workflow. Do not recursively delegate. Do not use arbitrary project-local agents without explicit trust and scope.
 

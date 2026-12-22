@@ -1,2 +1,2 @@
 # Pinned Pi packages for this ext. Same format as ../../packages.txt.
-npm:pi-fallow@0.6.2
+npm:pi-fallow@0.7.0

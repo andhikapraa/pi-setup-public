@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/garrytan/gstack",
+  "derivedAt": "2026-10-03 (Initial portable Pi setup; original commit not recorded)",
+  "reviewedCommit": "ba2289e1cd9f2387d069b3b6c51b404d56c4a1e9",
+  "reviewedAt": "2026-11-09",
+  "mode": "rewritten",
+  "upstreamSync": "Consolidated and rewritten for Pi; not line-diffable against upstream. Review upstream ideas manually when refreshing."
+}

@@ -45,7 +45,7 @@ die() { printf '\033[31m[pi-setup]\033[0m %s\n' "$*" >&2; exit 1; }
 interactive() { [[ -t 0 && -t 1 ]]; }
 
 command -v pi >/dev/null || die "pi is not installed. Install it first: curl -fsSL https://pi.dev/install.sh | sh"
-command -v node >/dev/null || die "node is required (Pi needs Node.js >= 22.19)"
+command -v node >/dev/null || die "node is required (Node.js >= 24.15: Pi needs 22.19, the context-mode ext needs 24.15)"
 command -v git >/dev/null || die "git is required"
 
 STAMP="$(date +%Y%m%dT%H%M%S)"
@@ -171,6 +171,25 @@ elif has axon "$REMOVED_EXT"; then
   fi
 fi
 
+# AI Hub (a LiteLLM proxy) is a local package for the same reason. It has no npm dependencies.
+AIHUB_DIR="$AGENT_DIR/local-packages/pi-aihub-ext"
+if has aihub "$EXT"; then
+  say "Installing AI Hub provider (ext/aihub)"
+  rm -rf "$AIHUB_DIR"
+  mkdir -p "$AGENT_DIR/local-packages"
+  cp -a "$REPO_DIR/ext/aihub/package" "$AIHUB_DIR"
+  pi install "$AIHUB_DIR"
+elif has aihub "$REMOVED_EXT"; then
+  say "Removing AI Hub provider"
+  pi remove "$AIHUB_DIR" >/dev/null 2>&1 || true
+  rm -rf "$AIHUB_DIR"
+  if [[ -e "$AGENT_DIR/models.json" ]]; then
+    backup "$AGENT_DIR/models.json"
+    node -e 'const fs = require("fs"), f = process.argv[1], m = JSON.parse(fs.readFileSync(f, "utf8"));
+      if (m.providers) delete m.providers.aihub; fs.writeFileSync(f, JSON.stringify(m, null, 2) + "\n");' "$AGENT_DIR/models.json"
+  fi
+fi
+
 # 3. Settings Pi doesn't set through `pi install`: theme, model defaults, disabled builtins.
 #    Keys already set on this machine win, except the builtin-MCP toggle
 #    (pi-mcp-adapter replaces it).
@@ -264,6 +283,60 @@ EOF
     wait "$warm" 2>/dev/null || true
     kill "$guard" 2>/dev/null || true
     say "Model catalogs warmed"
+  fi
+fi
+
+if has aihub "$EXT"; then
+  # aihub-config.json holds the base URL and how to read the keys, never a key. The machine
+  # key lives in the OS keyring under service omp-aihub (one key per machine, so usage is
+  # visible per machine and one machine can be blocked alone). Existing values win.
+  aihub_conf="$AGENT_DIR/aihub-config.json"
+  key_resolver=""
+  case "$(uname -s)" in
+    Darwin) key_resolver="!security find-generic-password -s omp-aihub -w $HOME/Library/Keychains/login.keychain-db" ;;
+    Linux)  key_resolver='!secret-tool lookup service omp-aihub account machine' ;;
+  esac
+  aihub_url="${AIHUB_BASE_URL-}"
+  if [[ -z "$aihub_url" ]] && interactive && ! node -e 'process.exit(require(process.argv[1]).baseUrl ? 0 : 1)' "$aihub_conf" 2>/dev/null; then
+    read -r -p "LiteLLM proxy base URL for AI Hub (e.g. https://ai.example.com; Enter to skip): " aihub_url
+  fi
+  node - "$aihub_conf" "$key_resolver" "$aihub_url" <<'EOF'
+const fs = require("node:fs");
+const [file, resolver, baseUrl] = process.argv.slice(2);
+const c = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+const before = JSON.stringify(c);
+if (!c.apiKeyResolver && resolver) c.apiKeyResolver = resolver;
+if (!c.baseUrl && baseUrl) c.baseUrl = baseUrl.replace(/\/+$/, "").replace(/\/v1$/, "");
+if (JSON.stringify(c) !== before) {
+  fs.writeFileSync(file, JSON.stringify(c, null, 2) + "\n", { mode: 0o600 });
+  console.log("[pi-setup] Wrote aihub-config.json (key read from the OS keyring at runtime)");
+}
+EOF
+  # Tell the user how to store the key when the resolver finds nothing yet.
+  if ! node -e 'const c=require(process.argv[1]); process.exit(c.baseUrl && c.apiKeyResolver ? 0 : 1)' "$aihub_conf" 2>/dev/null; then
+    say "AI Hub: set baseUrl and apiKeyResolver in $aihub_conf"
+  elif ! sh -c "$(node -p 'require(process.argv[1]).apiKeyResolver.replace(/^!/, "")' "$aihub_conf")" >/dev/null 2>&1; then
+    case "$(uname -s)" in
+      Darwin) say "AI Hub: store this machine's key: security add-generic-password -s omp-aihub -a \"\$USER\" -w" ;;
+      Linux)  say "AI Hub: store this machine's key: secret-tool store --label 'AI Hub' service omp-aihub account machine" ;;
+    esac
+  fi
+
+
+  # Warm the AI Hub catalog. Until it is stored, Pi does not know aihub/<default> at startup and
+  # the first session silently uses another provider. /aihub-status refreshes the catalog
+  # without calling a model. Bounded to 60s (macOS has no `timeout`).
+  if node -e 'const c=require(process.argv[1]); process.exit(c.baseUrl && c.apiKeyResolver ? 0 : 1)' "$aihub_conf" 2>/dev/null; then
+    (cd "$(mktemp -d)" && pi -p --no-session --no-tools "/aihub-status" </dev/null >/dev/null 2>&1) & warm=$!
+    ( sleep 60; kill "$warm" 2>/dev/null ) & guard=$!
+    disown "$guard"
+    wait "$warm" 2>/dev/null || true
+    kill "$guard" 2>/dev/null || true
+    if node -e 'process.exit((JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).aihub?.models?.length ?? 0) > 0 ? 0 : 1)' "$AGENT_DIR/models-store.json" 2>/dev/null; then
+      say "AI Hub catalog warmed"
+    else
+      say "AI Hub catalog not warmed (key missing or proxy unreachable); run /aihub-status in Pi once"
+    fi
   fi
 fi
 

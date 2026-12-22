@@ -1,0 +1,22 @@
+{
+  "name": "pi-aihub-ext",
+  "version": "0.1.0",
+  "description": "LiteLLM proxy provider for Pi: model discovery from /v1/model/info, usage, health and key tools.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "litellm",
+    "aihub"
+  ],
+  "type": "module",
+  "pi": {
+    "name": "AI Hub",
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "^0.87.1",
+    "@earendil-works/pi-coding-agent": "^0.87.1"
+  }
+}

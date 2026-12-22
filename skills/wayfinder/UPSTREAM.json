@@ -6,5 +6,8 @@
   ],
   "installedAt": "2026-07-28",
   "adaptation": "OMP-native decision mapping with durable tracker-or-.scratch state and handoff to program",
-  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history."
+  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history.",
+  "reviewedCommit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+  "reviewedAt": "2026-11-09",
+  "upstreamSync": "Reviewed through 4ae2317ddb22; no behavior adopted. Not adopted: CONTEXT.md to GLOSSARY.md rename; Claude-specific Skill-tool phrasing; wayfinder triage-label removal already matches (this adaptation never used triage labels)."
 }

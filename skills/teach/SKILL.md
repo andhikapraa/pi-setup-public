@@ -125,6 +125,8 @@ A lesson is one self-contained HTML file under `lessons/`, numbered monotonicall
 7. one spaced-recall prompt from an earlier lesson when relevant;
 8. a short checkpoint that determines the next lesson.
 
+In multiple-choice items, make every option the same length in words (and characters where practical) and vary which position holds the correct answer, so form never hints at the answer.
+
 Keep the lesson usable without external scripts or network access. Use accessible semantic HTML and restrained styling. Do not open a browser automatically.
 
 When the user explicitly wants a shareable or Postplan lesson, read the installed `html-communication` skill from the location the client lists for installed skills, create the lesson through that workflow, publish it, and record the URL. Otherwise keep lessons private and local.

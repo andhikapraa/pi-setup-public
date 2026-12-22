@@ -37,6 +37,8 @@ const KNOWN_MODEL_METADATA: Record<string, {
   // entries it silently clamps a requested xhigh to high.
   "claude-sonnet-5-5": { thinkingLevelMap: { off: null, xhigh: "xhigh", max: "max" } },
   "claude-fable-5-1": { thinkingLevelMap: { off: null, xhigh: "xhigh", max: "max" } },
+  // Anthropic documents 5.2 thinking as always on, so "off" stays hidden even though Axon accepts it.
+  "claude-fable-5-2": { thinkingLevelMap: { off: null, xhigh: "xhigh", max: "max" } },
   "claude-opus-5-5": { thinkingLevelMap: { xhigh: "xhigh", max: "max" } },
   // Axon's catalog marks Haiku as non-reasoning, so Pi sent no thinking at all,
   // but Axon accepts adaptive thinking with effort up to xhigh (verified 2026-10-10).
@@ -51,6 +53,7 @@ const KNOWN_MODEL_METADATA: Record<string, {
 const CLAUDE_FALLBACKS: Record<string, string[]> = {
   "claude-opus-5-5": ["claude-sonnet-5-5"],
   "claude-fable-5-1": ["claude-opus-5-5"],
+  "claude-fable-5-2": ["claude-fable-5-1"],
 };
 
 function claudeTransport(modelId: string, baseUrl: string): Pick<AxonProviderModelConfig, "api" | "baseUrl" | "compat"> | undefined {

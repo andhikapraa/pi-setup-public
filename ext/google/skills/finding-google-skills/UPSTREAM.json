@@ -10,5 +10,8 @@
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "adaptation": "Replace raw curl/wget catalog retrieval with OMP-native GitHub file reads and context-mode filtering; prohibit automatic catalog installation or persistence.",
-  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history."
+  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history.",
+  "reviewedCommit": "2194d3b8b1f31975fef2f1a0ae6b9ab55bd7ceee",
+  "reviewedAt": "2026-11-09",
+  "upstreamSync": "Reviewed through 2194d3b8b1f3: upstream broadened the description to stack-choice requests that name no Google product and added curl -L; not adopted (would trigger on most architecture questions; the Pi version does not use curl)."
 }

@@ -1,0 +1,5 @@
+# Pinned Pi packages for this ext. Same format as ../../packages.txt.
+# design-taste-frontend (tasteskill v2.5.1, MIT). Loaded as a package rather than vendored: the
+# skill ships ~37 MB of layout assets. Its Claude Code Stop hook (scripts/gate.mjs) does not run
+# in Pi; run the gate by hand as the skill's finish step describes.
+git:github.com/Leonxlnx/taste-skill@f6b76575f949707b4e3c37cd86cb44b0b98643e8

@@ -8,5 +8,8 @@
   ],
   "installedAt": "2026-07-28",
   "adaptation": "OMP-native durable program manifests, one graph approval gate, amendment invalidation, and execution handoff to do",
-  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history."
+  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history.",
+  "reviewedCommit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+  "reviewedAt": "2026-11-09",
+  "upstreamSync": "Adopted from upstream through 4ae2317ddb22: tracker tickets published blockers-first as sub-issues of the parent with native dependency links. Not adopted: CONTEXT.md to GLOSSARY.md rename; Skill-tool invocation phrasing (Claude-specific)."
 }

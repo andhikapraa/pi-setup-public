@@ -22,7 +22,7 @@ If specification-blocking fog remains, use `wayfinder`. If the work fits one foc
 
 Read `AGENTS.md` and the relevant files under `docs/agents/`, especially `project.md`, domain rules, and tracker contract. Read the completed Wayfinder map and linked decision records when one exists. Current source, tests, configuration, and runtime behavior remain authoritative for implementation facts.
 
-Canonical state is either an explicitly authorized tracker record or:
+Canonical state is either an explicitly authorized tracker record (publish tickets in dependency order, blockers first, attach each to the program's parent issue as a sub-issue where the tracker supports it, and express blocking through the tracker's native dependency link) or:
 
 ```text
 .scratch/<slug>/program.json

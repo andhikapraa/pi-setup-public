@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/google/skills",
-  "commit": "a7123f80525a4438bc9601d7d6511dfde674b620",
+  "commit": "2194d3b8b1f31975fef2f1a0ae6b9ab55bd7ceee",
   "sourcePath": "skills/cloud/gcloud/SKILL.md",
-  "sourceBlobSha": "0d3a1846a426c722f860d44346e4607f2548f0d5",
-  "sourceSha256": "b9c799dd8ca9a46882de18ea29fd02766bb3d9d520d96f037fdc8f6200e40272",
+  "sourceBlobSha": "c9b7cfb87f3b41c221c120d8dfb85d0fcb2e8f84",
+  "sourceSha256": "4e8c58e24c71a42803ac211e8c03c5f6f22279960e66819c1ee14f984a4668be",
   "installedAt": "2026-08-31",
   "mode": "adapted",
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "adaptation": "Preserve mandatory leaf-command help, output reduction, explicit project/location scope, and mutation guardrails; add OMP production, DNS, credential-storage, and profile-scoped MCP boundaries.",
-  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history."
+  "localChanges": "Further adapted for Pi in pi-setup after the OMP adaptation above; see git history.",
+  "reviewedCommit": "2194d3b8b1f31975fef2f1a0ae6b9ab55bd7ceee",
+  "reviewedAt": "2026-11-09",
+  "upstreamSync": "Merged through 2194d3b8b1f3: no autonomous gcloud CLI or component installs. Upstream usage attribution (CLOUDSDK_METRICS_REQUEST_ATTRIBUTION and User-Agent tags) intentionally not adopted: it is Google telemetry, not behavior."
 }

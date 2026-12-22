@@ -1,28 +1,40 @@
-# Tools
-Run `android layout --help` and `android screen --help`.
+# Interacting with Android devices
+
+Verbatim from Google's android/skills `devtools/android-cli/SKILL.md` at commit bf68e2d66a99.
+
+Use the `android layout` command to inspect the UI layout of an Android
+application in JSON format. Use the `android screen` command to visually inspect
+the UI and obtain bounding coordinates for visual regions.
+`android layout` dumps the UI as JSON. `android screen capture -o <file path>` saves a PNG.
+Both auto-select the device when only one is connected; with more than one, pass `--device=<serial>` (use `adb devices` to list serials).
 
 ## UI Dump
-`android layout`  returns a flat JSON list of the UI elements on screen.
-`android layout --diff` returns a flat JSON list of the UI elements that have changed since the last call to `layout` or `layout --diff`
+
+`android layout` returns a JSON tree of the UI elements on screen.
 
 Each JSON object represents a UI element in the Android app. The following properties may be present:
 - `text` - any literal text the element contains
-- `resourceId` - the Android resource id used to refer to the element
-- `contentDesc` - a description of a UI element for use by accessibility tools
-- `interactions` - the set of user interactions the element supports. May contain one or more of: `checkable`, `clickable`, `focusable`, `scrollable`, `long-clickable`, `password`
-- `state` - the set of states the element is in. May contain one or more of `checked`, `focused`, `selected`
+- `resource-id` - the Android resource id used to refer to the element
+- `content-desc` - a description of a UI element for use by accessibility tools
+- `interactions` - the set of user interactions the element supports. May contain one or more of: `CHECKABLE`, `CLICKABLE`, `FOCUSABLE`, `SCROLLABLE`, `LONG-CLICKABLE`, `PASSWORD`
+- `state` - the set of states the element is in. May contain one or more of `CHECKED`, `FOCUSED`, `SELECTED`
 - `bounds` - the screen coordinates of the bounding rectangle of the element, in the format `[min X,min Y][max X, max Y]`
 - `center` - the screen coordinates of the center of the element, in the format `[x,y]`
-- `off-screen` - if true, the element is in the UI hierarchy but not visible; it may require scrolling to view.
+- `off-screen` - if true, the element is in the UI hierarchy but not within the bounds of the screen; it may require scrolling to view.
+- `hidden` - if true, the element is in the UI hierarchy but not visible or interactive on screen.
 
-Use `layout` as a primary means of examining an Android app. Use `layout --diff` to focus on changes and to keep your context small.
-Example: When entering digits into a calculator, use `layout --diff` to output only the digit readout element.
+Use `layout` as a primary means of examining an Android app.
 
-`layout` may fail due to the app displaying a WebView or animation; in these cases, use `android screen --annotate` to inspect the app.
-This failure will likely resolve after navigating away from the current screen.
+By default, `layout` only returns elements that have content or are interactive:
+- elements with non-empty `text` or `content-desc` properties
+- elements with non-empty `interactions` or `state`
+To return all elements, use the `--full` flag
+
+If `layout` continues to fail, use `android screen capture --annotate` to inspect the app.
 
 ## Screenshot
-`android screen capture -o <file path>` saves a PNG of the current device screen to `<file path>`
+
+`android screen capture -o <file path>` (or `--output=<file path>`) saves a PNG of the current device screen to `<file path>`.
 
 Use `screen capture` as a secondary means of examining an Android app
 Examples:
@@ -30,54 +42,62 @@ Examples:
 - Looking at a `WebView` (web content does not always appear in the ui dump)
 - Trying to find a UI element by its visual appearance
 
-**IMPORTANT**: Always *VISUALLY* examine the PNG image returned from `android screen` BEFORE doing anything else.
+**IMPORTANT** : Always *VISUALLY* examine the PNG image returned from any `android screen` command BEFORE doing anything else.
 
-## Annotated Screenshot
-`android screen capture --annotate -o <file path>`
-`android screen resolve --screen <path> --string <string>`
+### Annotated Screenshot
+
+`android screen capture --annotate -o <file path>` (or `-a -o <file path>`)
+`android screen resolve --screenshot <path> --string <string>`
 
 The `--annotate` command adds numerical labels and bounding boxes around UI elements. Use this command to locate UI elements that cannot
 be located in the `layout` output.
 
-**IMPORTANT**: When using `android screen --annotate`, always *VISUALLY* examine the resulting PNG file.
-
 To refer to these labels in input commands, use `screen resolve` to convert labels into coordinates:
 
-`android screen resolve --screen <file path> --string "#3"` returns `<x coord of region 3> <y coord of region 3>`
+`android screen resolve --screenshot <file path> --string "#3"` returns `<x coord of region 3> <y coord of region 3>`
 
 To save turns, you can combine shell commands:
 
-`adb shell input $(android screen resolve --screen screen.png --string "tap #34")`
+`adb shell input $(android screen resolve --screenshot screen.png --string "tap #34")`
 
 This command taps on region #34 from `screen.png`
 
 ## Input
+
 Use `adb shell input` for interacting with Android devices.
 Refer to the `"interactions"` property of an element for what interactions can be performed on a particular element.
 
 Interact with UI elements with their `center` coordinate or their `bounds` coordinates:
-```json
+`json
 {
-  "key": -248568265,
-  "class": "android.widget.Button",
-  "bounds": "[138,9][167,38]",
-  "center": "[152,23]"
-}
-```
+"key": -248568265,
+"class": "android.widget.Button",
+"bounds": "[138,9][167,38]",
+"center": "[152,23]"
+}`
 To tap on this button, you would execute `adb shell input tap 152 23`. This taps the center.
 
-```json
-{
-  "key": 12487234,
-  "class": "com.example.ui.ScrollableList",
-  "bounds": "[100,200][400,600]",
-  "center": "[250,400]"
-}
-```
+    {
+      "key": 12487234,
+      "class": "com.example.ui.ScrollableList",
+      "bounds": "[100,200][400,600]",
+      "center": "[250,400]"
+    }
+
 To scroll down on this list, you would execute `adb shell input swipe 250 400 250 200 500`. This swipes from the center to the top over 500ms.
 
-# Android Interaction Rules
-1. Always ensure text input fields have `"focused"` in their `"state"` list before entering text
-2. If an element has `"scrollable"` in its `"interactions"` list, try scrolling it when looking for missing UI elements
-2. Always scroll slowly when executing scroll inputs. The 5th argument to `adb shell input swipe` controls scroll duration.
-3. Content may take time to load; if a `layout` is missing information after you take an action, wait a few seconds, then perform `layout --diff` to see if anything changes.
+### Text Input
+
+To enter text, ensure the field is focused and execute `adb shell input text "<text>"`.
+
+- **Spaces (`%s`):** Replace spaces with `%s` (Android ignores text after raw spaces): `adb shell input text "Hello%sworld"` (enters `"Hello world"`).
+- **Special characters:** Escape shell metacharacters (`&`, `$`, `(`, `)`, `!`): `adb shell input text "AT\&T"` or `adb shell input text 'Price:\$10'`.
+- **Submit / Enter:** `adb shell input keyevent 66`
+
+## Android Interaction Rules
+
+1. Always ensure text input fields have `"FOCUSED"` in their `"state"` list before entering text.
+2. If an element has `"SCROLLABLE"` in its `"interactions"` list, try scrolling it when looking for missing UI elements.
+3. Always scroll slowly when executing scroll inputs. The 5th argument to `adb shell input swipe` controls scroll duration.
+4. Content may take time to load; if a `layout` is missing information after you take an action, wait a few seconds, then perform `layout` again to see if anything changes.
+

@@ -1,9 +1,9 @@
 {
   "repository": "https://github.com/pbakaus/impeccable",
-  "version": "4.7.0",
+  "version": "4.8.1",
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "originallyVendored": "skill-v4.1.2 (commit 380cfcb08eccc9787f1153d15fed3de939765230), official Pi provider payload",
-  "vendoredFrom": "skill-v4.7.0 (commit aeeb3d8c30b5f95aeeb3e893b0f1a308af8fdb8f), .pi/skills/impeccable",
+  "vendoredFrom": "skill-v4.8.1 (commit 3a3dc83ba7607880ac1607c5906045295f3b6bc7), .pi/skills/impeccable",
   "localChanges": "Frontmatter only: top-level `version` moved to `metadata.version` so the skill passes the Agent Skills validator. Otherwise none to the skill files; they are the upstream Pi payload as released. Pi-specific glue lives outside the skill: the post-edit hook in ../../extensions/impeccable-hook.ts."
 }

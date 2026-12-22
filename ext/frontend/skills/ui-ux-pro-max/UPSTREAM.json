@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-  "version": "2.15.0",
-  "commit": "7246805992a42b7bba37d4cac83b01416f0c6c44",
+  "version": "2.15.0+4f2dbb6",
+  "commit": "4f2dbb67e64969a9a30ab00742f2d55d66ddec2b",
   "source": ".claude/skills/ui-ux-pro-max",
   "license": "MIT",
   "licenseFile": "LICENSE (copied from the upstream repository root)",

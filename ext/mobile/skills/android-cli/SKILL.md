@@ -5,7 +5,7 @@ license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
   adaptation: OMP
-  source-commit: ea05a53683d1fb1fc701c3ad91f494d25d4fc7c6
+  source-commit: bf68e2d66a992a1e6aeb7e9263293cc23fcbf475
 ---
 
 # Android CLI
@@ -92,13 +92,15 @@ Use Android CLI where it adds structure:
 
 ```bash
 android layout --pretty
-android layout --diff
+android layout --full    # newer CLIs: include elements without content or interactions
+android layout --diff    # older CLIs: only elements changed since the last dump
 android screen capture -o screen.png
+android screen capture --annotate -o screen.png
 android docs search "<keywords>"
 android docs fetch <kb-url>
 ```
 
-Use `adb` for low-level operations such as shell commands, input, file transfer, package state, logcat, port forwarding, and device properties. Always target an explicit serial when more than one device is connected.
+`--full` and `--diff` depend on the installed CLI version; check `android layout --help`. `layout` and `screen` auto-select the only connected device; with more than one, pass `--device=<serial>`. Use `adb` for low-level operations such as shell commands, input, file transfer, package state, logcat, port forwarding, and device properties. Always target an explicit serial when more than one device is connected.
 
 Read [references/interact.md](references/interact.md) before driving a device UI. Read [references/journeys.md](references/journeys.md) before authoring or running a journey test.
 

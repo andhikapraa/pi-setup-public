@@ -1,14 +1,12 @@
 {
   "repository": "https://github.com/cloudflare/skills",
-  "sourceCommit": "f96bff754e428838818017f75817f0f9428acd48",
+  "sourceCommit": "6eb6c781aa9b6438e0c7307bd102788a75fe1a6d",
   "sourceFile": "skills/wrangler/SKILL.md",
-  "sourceFileLastChangedCommit": "8c01b03b0a09a01581beed87b656cf634009e735",
-  "sourceFileLastChangedAt": "2026-04-22T18:05:21Z",
-  "sourceSha256": "42abe11ba6c0cb0c135deed1d591d844838fe0b61fc8c6d675a832435508a61b",
+  "sourceFileLastChangedCommit": "0e09df4cdbd66350c9d4d3b07e888fc58b3d229b",
+  "sourceFileLastChangedAt": "2026-10-27T16:25:48Z",
+  "sourceSha256": "a39de5c69f50e88759736a6ec7ad07f402c15f7a58a3224bcf979dce42013b13",
   "license": "Apache-2.0",
   "licenseSha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-  "observedWranglerVersion": "4.127.1",
-  "observedWranglerPublishedAt": "2026-08-28T14:52:53.481Z",
-  "vendoredAt": "2026-08-29",
-  "adaptation": "Preserve Cloudflare's current command and configuration reference while enforcing OMP repository-local version resolution, explicit dependency and remote-mutation authorization, secret-safe command handling, the programmatic DNS prohibition, and OMP-owned skill updates."
+  "vendoredAt": "2026-11-09",
+  "adaptation": "Upstream rewrote the skill as a short retrieval-first guide (cf CLI for new projects, Wrangler only for existing Wrangler configs, Workers Previews). Pi keeps upstream sections verbatim except: an added Pi ownership and safety section (repository-local version, no implicit installs or upgrades, no Wrangler-managed skill installs, explicit authorization for remote mutations including Previews, no programmatic DNS, secret-safe handling); the Inspect step asks before adding Wrangler; the cf-cli skill pointer and the skill-feedback reference (public GitHub issue drafting) are dropped."
 }
