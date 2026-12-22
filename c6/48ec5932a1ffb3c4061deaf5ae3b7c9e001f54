@@ -1,0 +1,47 @@
+ext/aihub/ABOUT
+  s_02b7f95d1135c7::t_f56ca9cf99cee4 1
+ext/aihub/package/package.json
+  s_02b7f95d1135c7::t_4ca3126be7edb3 1-22
+ext/aihub/package/src/admin.ts
+  s_48df9de53faff9::t_25ba6fff0482c0 1-5,7,9-17,20-26,28,31-32,34-35,37-44,46-49,51-55,57-61,64-68,70-75,77,79-107,109-110,112-127,129-147,149-216,219-227,229,231-232,234-244,247-257
+ext/aihub/package/src/config.ts
+  s_48df9de53faff9::t_62aea0d8a70793 1-2,4-14,16-18,20-26,28,30-33,35-38,40-47,49-53,55-61,63-66,68-73
+ext/aihub/package/src/index.ts
+  s_02b7f95d1135c7::t_42a6678f508922 1-51
+ext/aihub/package/src/models.ts
+  s_de08d28f21e84f::t_7ebbee30eda388 1-114,116-161,163-188
+ext/aihub/package/src/tools.ts
+  s_48df9de53faff9::t_514acc67314225 1-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c648ec5932a1ffb3c4061deaf5ae3b7c9e001f54",
+  "prompts": {},
+  "sessions": {
+    "s_02b7f95d1135c7": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a12170-a1b9-72e0-9788-59cd835d493f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    },
+    "s_48df9de53faff9": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23ac2-5e1d-75ed-9e87-4be111a7e11d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    },
+    "s_de08d28f21e84f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a29c5f-ed67-73e3-b0cf-7aecdbd99a32",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    }
+  }
+}
