@@ -147,7 +147,7 @@ export function registerAiHubTools(pi: ExtensionAPI, rootUrl: string): void {
   pi.registerTool({
     name: "aihub_health",
     label: "AI Hub Health",
-    description: "Check every AI Hub deployment (each model on mac-mini and contabo) with a live test call. Uses the LiteLLM master key and takes up to a minute.",
+    description: "Check every AI Hub deployment (each model on each upstream) with a live test call. Uses the LiteLLM master key and takes up to a minute.",
     annotations: { readOnlyHint: true, openWorldHint: true },
     parameters: Type.Object({}),
     async execute(_id, _params, signal) {
