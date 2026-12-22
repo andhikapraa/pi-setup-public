@@ -1,0 +1,19 @@
+package.json
+  s_de08d28f21e84f::t_4a385c40e506b8 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "be5a98f521631de544ab8ec6d2c24d53faf729c5",
+  "prompts": {},
+  "sessions": {
+    "s_de08d28f21e84f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a29c5f-ed67-73e3-b0cf-7aecdbd99a32",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    }
+  }
+}
