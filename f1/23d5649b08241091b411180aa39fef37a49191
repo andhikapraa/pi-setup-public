@@ -1,0 +1,14 @@
+ext/aihub/package/src/tools.ts
+  h_690cf8a536e111 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f123d5649b08241091b411180aa39fef37a49191",
+  "prompts": {},
+  "humans": {
+    "h_690cf8a536e111": {
+      "author": "Muhammad Andhika Prasetya <andhikapraa@gmail.com>"
+    }
+  }
+}
